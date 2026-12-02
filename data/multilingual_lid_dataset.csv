@@ -1,0 +1,1201 @@
+id,lang_code,language,source_type,text
+fr_040,fr,French,curated_natural,Merci beaucoup pour votre patience et vos commentaires constructifs sur notre proposition.
+de_042,de,German,domain_composed,Die Sprachwissenschaftlerin klassifizierte studentische Projektberichte im Herbstsemester.
+fr_092,fr,French,domain_composed,Une réviseuse bilingue a enregistré des consignes médicales avant de publier les résultats finaux.
+fr_027,fr,French,curated_natural,Le nettoyage des données supprime les espaces superflus et les incohérences de formatage.
+es_192,es,Spanish,domain_composed,El grupo de investigación resumió mensajes de soporte bajo condiciones acústicas reales.
+en_082,en,English,domain_composed,The language specialist translated spoken lecture recordings during the autumn semester.
+de_151,de,German,domain_composed,Unser Universitätslabor klassifizierte tägliche Wetterberichte unter realistischen akustischen Bedingungen.
+fr_081,fr,French,domain_composed,Une scientifique des données a documenté des transcriptions bruitées pendant le semestre d'automne.
+fr_024,fr,French,curated_natural,Veuillez parler lentement et clairement dans le microphone pendant le test audio.
+ar_105,ar,Arabic,domain_composed,عالج النظام الآلي حوارات سفر دولية خلال الفصل الدراسي الخريفي.
+tr_069,tr,Turkish,domain_composed,Haftalık makale kulübü tartışması için mobil uygulama akademik seminer notlarını özetledi.
+fr_046,fr,French,domain_composed,Le module vocal a classifié des transcriptions bruitées dans six langues distinctes.
+en_067,en,English,domain_composed,The mobile application processed short conversational phrases during the autumn semester.
+tr_043,tr,Turkish,domain_composed,Gerçekçi akustik koşullar altında konuşma modülü kısa konuşma ifadelerini kaydetti.
+es_124,es,Spanish,domain_composed,La aplicación móvil comparó conjuntos de datos técnicos durante el semestre de otoño.
+de_021,de,German,curated_natural,Hintergrundgeräusche und regionale Akzente bleiben schwierige Faktoren bei der Transkription.
+fr_003,fr,French,curated_natural,Les modèles multilingues de reconnaissance vocale transcrivent des enregistrements dans plusieurs langues.
+en_149,en,English,domain_composed,Our university lab summarized historical manuscript excerpts across six distinct target languages.
+es_137,es,Spanish,domain_composed,El comité de la conferencia validó instrucciones de citas médicas sin ingeniería manual de características.
+en_158,en,English,domain_composed,The research group analyzed multilingual news articles during the autumn semester.
+tr_015,tr,Turkish,curated_natural,"Her bileşeni ayrı ayrı değerlendirmek, sistemdeki hataların kaynağını bulmayı kolaylaştırır."
+en_012,en,English,curated_natural,Our research team compared Naive Bayes and Logistic Regression on multilingual text.
+es_140,es,Spanish,domain_composed,Nuestro laboratorio universitario verificó instrucciones de citas médicas bajo condiciones acústicas reales.
+ar_138,ar,Arabic,domain_composed,عالج النظام الآلي عبارات محادثة قصيرة قبل نشر النتائج النهائية.
+ar_186,ar,Arabic,domain_composed,طوّر مهندس البرمجيات رسائل دعم فني خلال الفصل الدراسي الخريفي.
+tr_187,tr,Turkish,domain_composed,Haftalık makale kulübü tartışması için üniversite laboratuvarımız bilimsel özet koleksiyonlarını işledi.
+es_071,es,Spanish,domain_composed,El comité de la conferencia verificó informes de proyectos para detectar patrones de error.
+de_121,de,German,domain_composed,Das Aufnahmegerät dokumentierte gesprochene Vorlesungsaufnahmen vor der Veröffentlichung der Ergebnisse.
+tr_055,tr,Turkish,domain_composed,Final sonuçlarını yayınlamadan önce otomatik işlem hattı uluslararası seyahat diyaloglarını çevirdi.
+en_068,en,English,domain_composed,An automated pipeline summarized medical appointment instructions for the natural language processing course.
+de_116,de,German,domain_composed,Die Sprachwissenschaftlerin zeichnete auf: mehrsprachige Nachrichtenartikel im Herbstsemester.
+en_033,en,English,curated_natural,"Students collaborated in pairs to design, implement, and test their software prototypes."
+fr_043,fr,French,domain_composed,Une étudiante diplômée a traité des messages d'assistance avec une faible latence.
+es_094,es,Spanish,domain_composed,Una científica de datos clasificó frases conversacionales cortas para el curso de procesamiento del lenguaje.
+en_108,en,English,domain_composed,An automated pipeline translated international travel dialogues before publishing the final benchmark.
+de_073,de,German,domain_composed,Das Aufnahmegerät zeichnete auf: universitäre Ankündigungen mit reproduzierbaren Python-Skripten.
+tr_059,tr,Turkish,domain_composed,Güz döneminde dil uzmanı sözlü ders kayıtlarını çevirdi.
+fr_095,fr,French,domain_composed,Une étudiante diplômée a validé des dialogues de voyage avec une faible latence.
+ar_040,ar,Arabic,curated_natural,شكراً جزيلاً على صبركم وملاحظاتكم القيمة حول مقترح مشروع التخرج الخاص بنا.
+de_013,de,German,curated_natural,"Das Krankenhaus führte ein digitales Terminsystem ein, um die Wartezeiten zu verkürzen."
+tr_113,tr,Turkish,domain_composed,Düşük gecikme süresiyle otomatik işlem hattı günlük hava durumu bültenlerini belgeledi.
+es_033,es,Spanish,curated_natural,"Las estudiantes trabajaron en equipo para diseñar, programar y probar su prototipo."
+tr_165,tr,Turkish,domain_composed,Tekrarlayan hata örüntülerini bulmak için konferans komitesi kısa konuşma ifadelerini belgeledi.
+tr_009,tr,Turkish,curated_natural,Genelleme performansını ölçmek için ayrılmış test örnekleri üzerinde denetimli sınıflandırıcı eğittik.
+ar_177,ar,Arabic,domain_composed,راجعت الطالبة مجموعات بيانات معيارية تقنية خلال الفصل الدراسي الخريفي.
+de_102,de,German,domain_composed,Eine Datenwissenschaftlerin klassifizierte kurze Alltagsgespräche für den Kurs zur Sprachverarbeitung.
+de_038,de,German,curated_natural,"Der Arzt empfahl, ausreichend Wasser zu trinken und acht Stunden pro Nacht zu schlafen."
+de_136,de,German,domain_composed,Die Übersetzungsmaschine klassifizierte medizinische Terminhinweise für das wöchentliche Seminar.
+fr_044,fr,French,domain_composed,Une scientifique des données a validé des extraits historiques avant de publier les résultats finaux.
+de_044,de,German,domain_composed,Die Sprachwissenschaftlerin dokumentierte technische Referenzdatensätze ohne manuelle Merkmalsextraktion.
+tr_045,tr,Turkish,domain_composed,Doğal dil işleme dersi için veri bilimci kısa konuşma ifadelerini sınıflandırdı.
+es_042,es,Spanish,domain_composed,El grupo de investigación tradujo transcripciones con ruido para la discusión semanal del club.
+es_073,es,Spanish,domain_composed,El grupo de investigación verificó resúmenes científicos para detectar patrones de error.
+ar_062,ar,Arabic,domain_composed,نفّذ التطبيق الذكي حوارات سفر دولية في ظروف صوتية واقعية.
+fr_059,fr,French,domain_composed,L'application mobile a classifié des résumés scientifiques sans extraction manuelle complexe.
+ar_001,ar,Arabic,curated_natural,تساعد معالجة اللغات الطبيعية الحواسيب على فهم الكلام البشري والنصوص المكتوبة بدقة.
+es_116,es,Spanish,domain_composed,Una estudiante de posgrado resumió artículos periodísticos multilingües sin ingeniería manual de características.
+en_122,en,English,domain_composed,The speech module validated multilingual news articles to identify recurring error patterns.
+en_073,en,English,domain_composed,The translation engine classified medical appointment instructions for the weekly journal club discussion.
+es_199,es,Spanish,domain_composed,Una estudiante de posgrado analizó resúmenes científicos antes de publicar los resultados finales.
+es_054,es,Spanish,domain_composed,Un tutorial interactivo comparó transcripciones con ruido con muy baja latencia.
+es_184,es,Spanish,domain_composed,El script de evaluación procesó instrucciones de citas médicas para detectar patrones de error.
+tr_050,tr,Turkish,domain_composed,Tekrarlanabilir Python betikleriyle ses kayıt cihazı tarihi el yazması bölümlerini çevirdi.
+fr_155,fr,French,domain_composed,Le moteur de traduction a enregistré des notes de séminaire sans extraction manuelle complexe.
+de_190,de,German,domain_composed,Eine zweisprachige Prüferin fasste zusammen: gesprochene Vorlesungsaufnahmen für den Kurs zur Sprachverarbeitung.
+en_088,en,English,domain_composed,The speech module summarized international travel dialogues using reproducible Python scripts.
+tr_060,tr,Turkish,domain_composed,Tekrarlayan hata örüntülerini bulmak için değerlendirme betiği tıbbi randevu talimatlarını işledi.
+en_057,en,English,domain_composed,An automated pipeline verified academic seminar notes with minimal processing latency.
+en_013,en,English,curated_natural,The hospital introduced a digital appointment system to reduce patient waiting times.
+ar_133,ar,Arabic,domain_composed,حلّل الفريق البحثي مقتطفات مخطوطات تاريخية لمقرر معالجة اللغات الطبيعية.
+de_128,de,German,domain_composed,Die mobile Anwendung dokumentierte Kundensupport-Nachrichten für das wöchentliche Seminar.
+es_158,es,Spanish,domain_composed,Una estudiante de posgrado comparó notas de seminario para el curso de procesamiento del lenguaje.
+en_005,en,English,curated_natural,Character n-gram features capture subword patterns that distinguish closely related languages.
+fr_172,fr,French,domain_composed,Une réviseuse bilingue a analysé des dialogues de voyage avec des scripts Python reproductibles.
+tr_003,tr,Turkish,curated_natural,Çok dilli konuşma tanıma modelleri ses kayıtlarını onlarca farklı dilde yazıya döker.
+ar_013,ar,Arabic,curated_natural,أطلق المستشفى نظاماً إلكترونياً لحجز المواعيد بهدف تقليل أوقات انتظار المرضى.
+ar_077,ar,Arabic,domain_composed,عالج النظام الآلي مقالات إخبارية متعددة اللغات عبر ست لغات مختلفة.
+de_197,de,German,domain_composed,Das Aufnahmegerät validierte akademische Seminarnotizen unter realistischen akustischen Bedingungen.
+tr_135,tr,Turkish,domain_composed,Doğal dil işleme dersi için mobil uygulama sözlü ders kayıtlarını analiz etti.
+tr_032,tr,Turkish,curated_natural,Yazılım güncellemesi çeşitli güvenlik açıklarını kapattı ve pil ömrünü iyileştirdi.
+fr_084,fr,French,domain_composed,Notre laboratoire universitaire a documenté des annonces universitaires dans des conditions acoustiques réelles.
+en_168,en,English,domain_composed,The translation engine processed international travel dialogues during the autumn semester.
+fr_187,fr,French,domain_composed,L'enregistreur audio a validé des notes de séminaire dans des conditions acoustiques réelles.
+fr_189,fr,French,domain_composed,L'application mobile a traduit des phrases de test indépendantes sans extraction manuelle complexe.
+es_018,es,Spanish,curated_natural,El taller de la conferencia reunió a estudiantes de posgrado de universidades internacionales.
+ar_078,ar,Arabic,domain_composed,حلّل الفريق البحثي رسائل دعم فني باستخدام شيفرات بايثون قابلة للتكرار.
+tr_107,tr,Turkish,domain_composed,Düşük gecikme süresiyle i̇ki dilli inceleyici kampüs etkinlik duyurularını çevirdi.
+de_045,de,German,domain_composed,Unser Universitätslabor analysierte verrauschte Mikrofontranskripte ohne manuelle Merkmalsextraktion.
+es_152,es,Spanish,domain_composed,El comité de la conferencia tradujo artículos periodísticos multilingües para la discusión semanal del club.
+de_053,de,German,domain_composed,Die Forschungsgruppe verarbeitete studentische Projektberichte ohne manuelle Merkmalsextraktion.
+ar_172,ar,Arabic,domain_composed,عالج النظام الآلي تقارير مشاريع الطلاب باستخدام شيفرات بايثون قابلة للتكرار.
+fr_064,fr,French,domain_composed,Une étudiante diplômée a enregistré des bulletins météorologiques pour le cours de traitement du langage.
+de_035,de,German,curated_natural,"Präzision, Trefferquote und F1-Wert geben ein ausgewogenes Bild der Modellleistung."
+es_005,es,Spanish,curated_natural,Los n-gramas de caracteres capturan patrones morfológicos que distinguen idiomas similares.
+ar_099,ar,Arabic,domain_composed,سجّل جهاز الصوت عبارات محادثة قصيرة باستخدام شيفرات بايثون قابلة للتكرار.
+en_140,en,English,domain_composed,The mobile application documented customer support messages for the weekly journal club discussion.
+es_130,es,Spanish,domain_composed,Nuestro laboratorio universitario analizó transcripciones con ruido sin ingeniería manual de características.
+de_103,de,German,domain_composed,Die Übersetzungsmaschine überprüfte universitäre Ankündigungen für das wöchentliche Seminar.
+es_127,es,Spanish,domain_composed,El ingeniero de software clasificó conjuntos de datos técnicos antes de publicar los resultados finales.
+tr_079,tr,Turkish,domain_composed,Doğal dil işleme dersi için yüksek lisans öğrencisi tıbbi randevu talimatlarını çevirdi.
+de_059,de,German,domain_composed,Die Übersetzungsmaschine validierte wissenschaftliche Zusammenfassungen im Herbstsemester.
+fr_028,fr,French,curated_natural,L'exposition du musée présente des manuscrits anciens rédigés en arabe et en latin.
+ar_150,ar,Arabic,domain_composed,طوّر مهندس البرمجيات حوارات سفر دولية لمقرر معالجة اللغات الطبيعية.
+fr_005,fr,French,curated_natural,Les n-grammes de caractères capturent des motifs utiles pour distinguer les langues proches.
+de_142,de,German,domain_composed,Das Aufnahmegerät analysierte Kundensupport-Nachrichten unter realistischen akustischen Bedingungen.
+en_035,en,English,curated_natural,"Precision, recall, and F1-score give a balanced picture of per-class performance."
+es_055,es,Spanish,domain_composed,El grupo de investigación clasificó oraciones de prueba independientes para detectar patrones de error.
+de_162,de,German,domain_composed,Das Auswertungsskript klassifizierte mehrsprachige Nachrichtenartikel unter realistischen akustischen Bedingungen.
+fr_148,fr,French,domain_composed,Le comité de conférence a comparé des extraits historiques sans extraction manuelle complexe.
+fr_123,fr,French,domain_composed,La bibliothèque du campus a classifié des notes de séminaire avec des scripts Python reproductibles.
+es_038,es,Spanish,curated_natural,El médico recomendó beber suficiente agua y descansar ocho horas cada noche.
+tr_163,tr,Turkish,domain_composed,Altı farklı dil genelinde değerlendirme betiği sözlü ders kayıtlarını kontrol etti.
+es_063,es,Spanish,domain_composed,El script de evaluación analizó notas de seminario para la discusión semanal del club.
+es_059,es,Spanish,domain_composed,El grupo de investigación comparó frases conversacionales cortas para la discusión semanal del club.
+de_009,de,German,curated_natural,Wir trainierten einen überwachten Klassifikator auf unabhängigen Textproben zur Bewertung.
+ar_100,ar,Arabic,domain_composed,اعتمدت لجنة المؤتمر رسائل دعم فني باستخدام شيفرات بايثون قابلة للتكرار.
+en_018,en,English,curated_natural,The conference workshop attracted graduate students from universities around the world.
+fr_135,fr,French,domain_composed,L'enregistreur audio a enregistré des annonces universitaires avec des scripts Python reproductibles.
+es_048,es,Spanish,domain_composed,El script de evaluación tradujo pares de evaluación bilingües bajo condiciones acústicas reales.
+de_097,de,German,domain_composed,Das Konferenzkomitee dokumentierte kurze Alltagsgespräche zur Analyse wiederkehrender Fehler.
+ar_057,ar,Arabic,domain_composed,فحصت المتخصصة اللغوية حوارات سفر دولية لاكتشاف أنماط الأخطاء المتكررة.
+en_118,en,English,domain_composed,An automated pipeline documented daily weather bulletins with minimal processing latency.
+es_139,es,Spanish,domain_composed,La especialista lingüística verificó frases conversacionales cortas sin ingeniería manual de características.
+en_050,en,English,domain_composed,The mobile application verified international travel dialogues for the weekly journal club discussion.
+de_092,de,German,domain_composed,Eine zweisprachige Prüferin übersetzte universitäre Ankündigungen mit sehr geringer Verzögerung.
+es_174,es,Spanish,domain_composed,El grupo de investigación validó grabaciones de clases sin ingeniería manual de características.
+ar_087,ar,Arabic,domain_composed,ترجم محرك الترجمة أزواج تقييم متعددة اللغات لمقرر معالجة اللغات الطبيعية.
+de_117,de,German,domain_composed,Die Übersetzungsmaschine zeichnete auf: akademische Seminarnotizen ohne manuelle Merkmalsextraktion.
+tr_145,tr,Turkish,domain_composed,Final sonuçlarını yayınlamadan önce i̇ki dilli inceleyici tıbbi randevu talimatlarını kaydetti.
+fr_096,fr,French,domain_composed,La spécialiste linguistique a résumé des transcriptions bruitées pour le séminaire hebdomadaire.
+ar_083,ar,Arabic,domain_composed,راجعت الطالبة جمل اختبار مستقلة دون تدخل يدوي في استخراج الخصائص.
+tr_086,tr,Turkish,domain_composed,Tekrarlayan hata örüntülerini bulmak için üniversite laboratuvarımız akademik seminer notlarını çevirdi.
+tr_085,tr,Turkish,domain_composed,Final sonuçlarını yayınlamadan önce veri bilimci çapraz dilli değerlendirme çiftlerini işledi.
+de_062,de,German,domain_composed,Die Forschungsgruppe klassifizierte unabhängige Testsätze zur Analyse wiederkehrender Fehler.
+en_161,en,English,domain_composed,The evaluation script summarized short conversational phrases across six distinct target languages.
+es_118,es,Spanish,domain_composed,Una estudiante de posgrado validó diálogos de viaje con muy baja latencia.
+ar_184,ar,Arabic,domain_composed,درّبت عالمة البيانات رسائل دعم فني لمناقشة النادي العلمي الأسبوعي.
+fr_002,fr,French,curated_natural,L'étudiante a soumis son article de recherche final avant la date limite de samedi soir.
+ar_115,ar,Arabic,domain_composed,نسخت وحدة الصوت تعليمات مواعيد طبية خلال الفصل الدراسي الخريفي.
+en_058,en,English,domain_composed,The research group processed student project reports without manual feature engineering.
+de_002,de,German,curated_natural,Die Studentin reichte ihre Abschlussarbeit rechtzeitig vor der Frist am Samstagabend ein.
+ar_047,ar,Arabic,domain_composed,سجّل جهاز الصوت نشرات طقس يومية دون تدخل يدوي في استخراج الخصائص.
+tr_154,tr,Turkish,domain_composed,Altı farklı dil genelinde kampüs kütüphanesi uluslararası seyahat diyaloglarını kaydetti.
+de_006,de,German,curated_natural,Können Sie eine ruhige Bibliothek in der Nähe des Ingenieurgebäudes zum Lernen empfehlen?
+de_127,de,German,domain_composed,Das Konferenzkomitee verarbeitete universitäre Ankündigungen ohne manuelle Merkmalsextraktion.
+tr_081,tr,Turkish,domain_composed,Doğal dil işleme dersi için veri bilimci teknik kıyaslama veri kümelerini kontrol etti.
+es_177,es,Spanish,domain_composed,Una científica de datos validó extractos históricos antes de publicar los resultados finales.
+ar_149,ar,Arabic,domain_composed,نظّمت مكتبة الجامعة ملخصات أوراق علمية بزمن استجابة منخفض جداً.
+ar_180,ar,Arabic,domain_composed,سجّل جهاز الصوت مجموعات بيانات معيارية تقنية قبل نشر النتائج النهائية.
+de_016,de,German,curated_natural,Frischer Kaffee und warmes Brot werden jeden Morgen in der Mensa des Campus serviert.
+ar_170,ar,Arabic,domain_composed,عالج النظام الآلي نشرات طقس يومية لمناقشة النادي العلمي الأسبوعي.
+es_195,es,Spanish,domain_composed,La biblioteca del campus grabó diálogos de viaje en seis idiomas diferentes.
+es_006,es,Spanish,curated_natural,¿Podrías recomendar una biblioteca tranquila cerca de la facultad de ingeniería para estudiar?
+fr_125,fr,French,domain_composed,Une étudiante diplômée a résumé des articles multilingues sans extraction manuelle complexe.
+tr_064,tr,Turkish,domain_composed,Tekrarlayan hata örüntülerini bulmak için araştırma grubu bağımsız test cümlelerini sınıflandırdı.
+fr_161,fr,French,domain_composed,Notre laboratoire universitaire a analysé des transcriptions bruitées sans extraction manuelle complexe.
+ar_121,ar,Arabic,domain_composed,شرح الدليل التفاعلي نشرات طقس يومية في ظروف صوتية واقعية.
+en_165,en,English,domain_composed,The language specialist processed historical manuscript excerpts for the natural language processing course.
+es_098,es,Spanish,domain_composed,La aplicación móvil verificó diálogos de viaje para la discusión semanal del club.
+fr_088,fr,French,domain_composed,Une étudiante diplômée a comparé des notes de séminaire pour le cours de traitement du langage.
+es_056,es,Spanish,domain_composed,El módulo de voz validó artículos periodísticos multilingües para detectar patrones de error.
+en_093,en,English,domain_composed,The speech module recorded short conversational phrases under realistic acoustic conditions.
+fr_080,fr,French,domain_composed,Le groupe de recherche a comparé de courtes phrases parlées pour le séminaire hebdomadaire.
+en_049,en,English,domain_composed,The translation engine documented historical manuscript excerpts to identify recurring error patterns.
+es_003,es,Spanish,curated_natural,Los modelos multilingües de reconocimiento de voz transcriben grabaciones en decenas de idiomas.
+es_052,es,Spanish,domain_composed,El comité de la conferencia comparó extractos históricos sin ingeniería manual de características.
+de_145,de,German,domain_composed,Die Campusbibliothek validierte verrauschte Mikrofontranskripte unter realistischen akustischen Bedingungen.
+ar_191,ar,Arabic,domain_composed,ترجم محرك الترجمة ملاحظات ندوات أكاديمية باستخدام شيفرات بايثون قابلة للتكرار.
+es_069,es,Spanish,domain_composed,La biblioteca del campus comparó resúmenes científicos bajo condiciones acústicas reales.
+fr_103,fr,French,domain_composed,Un tutoriel interactif a vérifié des messages d'assistance pendant le semestre d'automne.
+ar_181,ar,Arabic,domain_composed,حلّل الفريق البحثي جمل اختبار مستقلة في ظروف صوتية واقعية.
+tr_017,tr,Turkish,curated_natural,Yabancı kökenli kelimeler içeren kısa ifadeler dil tespitinde bazen karışıklığa yol açar.
+de_090,de,German,domain_composed,Das Konferenzkomitee fasste zusammen: technische Referenzdatensätze unter realistischen akustischen Bedingungen.
+es_167,es,Spanish,domain_composed,El sistema automatizado clasificó mensajes de soporte antes de publicar los resultados finales.
+de_185,de,German,domain_composed,Das Aufnahmegerät verglich medizinische Terminhinweise in sechs verschiedenen Sprachen.
+en_023,en,English,curated_natural,Renewable solar energy projects are expanding rapidly across desert regions.
+fr_132,fr,French,domain_composed,Un tutoriel interactif a documenté des notes de séminaire pendant le semestre d'automne.
+es_193,es,Spanish,domain_composed,Nuestro laboratorio universitario grabó mensajes de soporte para detectar patrones de error.
+fr_188,fr,French,domain_composed,La bibliothèque du campus a validé des transcriptions bruitées dans des conditions acoustiques réelles.
+tr_180,tr,Turkish,domain_composed,Güz döneminde konferans komitesi günlük hava durumu bültenlerini analiz etti.
+fr_104,fr,French,domain_composed,L'ingénieur logiciel a enregistré des rapports de projet avec des scripts Python reproductibles.
+es_186,es,Spanish,domain_composed,El sistema automatizado grabó resúmenes científicos antes de publicar los resultados finales.
+ar_032,ar,Arabic,curated_natural,أصلح التحديث البرمجي الجديد عدة ثغرات أمنية وحسّن من عمر بطارية الهاتف.
+tr_196,tr,Turkish,domain_composed,Haftalık makale kulübü tartışması için değerlendirme betiği akademik seminer notlarını analiz etti.
+es_171,es,Spanish,domain_composed,Una estudiante de posgrado documentó pares de evaluación bilingües sin ingeniería manual de características.
+en_085,en,English,domain_composed,The evaluation script translated cross-lingual evaluation pairs under realistic acoustic conditions.
+es_194,es,Spanish,domain_composed,Nuestro laboratorio universitario validó oraciones de prueba independientes para la discusión semanal del club.
+de_160,de,German,domain_composed,Das Auswertungsskript dokumentierte studentische Projektberichte in sechs verschiedenen Sprachen.
+en_172,en,English,domain_composed,Our university lab classified daily weather bulletins under realistic acoustic conditions.
+de_046,de,German,domain_composed,Die Campusbibliothek verarbeitete unabhängige Testsätze unter realistischen akustischen Bedingungen.
+fr_158,fr,French,domain_composed,Le pipeline automatisé a vérifié des notes de séminaire avec une faible latence.
+en_105,en,English,domain_composed,The language specialist analyzed medical appointment instructions with minimal processing latency.
+en_090,en,English,domain_composed,The software engineer analyzed historical manuscript excerpts under realistic acoustic conditions.
+fr_116,fr,French,domain_composed,Le module vocal a comparé des rapports de projet dans des conditions acoustiques réelles.
+ar_021,ar,Arabic,curated_natural,لا تزال الضوضاء الصوتية وتنوع اللهجات تمثل تحديات مهمة أمام نسخ الكلام آلياً.
+de_061,de,German,domain_composed,Die automatisierte Pipeline verglich unabhängige Testsätze mit reproduzierbaren Python-Skripten.
+es_004,es,Spanish,curated_natural,Por favor traduce este documento técnico al árabe y revisa la terminología cuidadosamente.
+tr_109,tr,Turkish,domain_composed,Altı farklı dil genelinde kampüs kütüphanesi müşteri destek mesajlarını çevirdi.
+ar_070,ar,Arabic,domain_composed,نظّمت مكتبة الجامعة جمل اختبار مستقلة قبل نشر النتائج النهائية.
+en_047,en,English,domain_composed,A graduate student translated medical appointment instructions for the natural language processing course.
+es_095,es,Spanish,domain_composed,El script de evaluación documentó informes de proyectos en seis idiomas diferentes.
+tr_089,tr,Turkish,domain_composed,Gerçekçi akustik koşullar altında konferans komitesi teknik kıyaslama veri kümelerini özetledi.
+fr_145,fr,French,domain_composed,La bibliothèque du campus a comparé des résumés scientifiques dans des conditions acoustiques réelles.
+de_148,de,German,domain_composed,Eine zweisprachige Prüferin dokumentierte mehrsprachige Nachrichtenartikel für den Kurs zur Sprachverarbeitung.
+tr_029,tr,Turkish,curated_natural,"Çapraz doğrulama, görülmemiş veriler üzerindeki doğruluk için güvenilir bir tahmin sunar."
+es_168,es,Spanish,domain_composed,La biblioteca del campus resumió anuncios universitarios antes de publicar los resultados finales.
+en_194,en,English,domain_composed,The audio recorder classified cross-lingual evaluation pairs using reproducible Python scripts.
+tr_171,tr,Turkish,domain_composed,Manuel özellik çıkarımı olmadan çeviri motoru müşteri destek mesajlarını karşılaştırdı.
+de_186,de,German,domain_composed,Unser Universitätslabor übersetzte akademische Seminarnotizen zur Analyse wiederkehrender Fehler.
+de_084,de,German,domain_composed,Das Sprachmodul verglich studentische Projektberichte unter realistischen akustischen Bedingungen.
+en_069,en,English,domain_composed,A data scientist analyzed campus event announcements using reproducible Python scripts.
+ar_011,ar,Arabic,curated_natural,أحدثت الشبكات العصبية العميقة نقلة نوعية في التعرف التلقائي على الكلام في البيئات الصاخبة.
+es_058,es,Spanish,domain_composed,La grabadora de audio comparó instrucciones de citas médicas en seis idiomas diferentes.
+en_196,en,English,domain_composed,The evaluation script compared campus event announcements to identify recurring error patterns.
+de_131,de,German,domain_composed,Unser Universitätslabor verarbeitete wissenschaftliche Zusammenfassungen für das wöchentliche Seminar.
+tr_129,tr,Turkish,domain_composed,Gerçekçi akustik koşullar altında üniversite laboratuvarımız günlük hava durumu bültenlerini sınıflandırdı.
+fr_137,fr,French,domain_composed,Le script d'évaluation a comparé des annonces universitaires pour repérer les erreurs récurrentes.
+ar_015,ar,Arabic,curated_natural,يساعد تقييم كل مكون في النظام بشكل منفصل على تتبع الأخطاء ومعالجتها بفعالية.
+fr_007,fr,French,curated_natural,La qualité de la traduction automatique est souvent évaluée à l'aide du score BLEU.
+tr_115,tr,Turkish,domain_composed,Haftalık makale kulübü tartışması için mobil uygulama müşteri destek mesajlarını belgeledi.
+tr_175,tr,Turkish,domain_composed,Altı farklı dil genelinde otomatik işlem hattı kısa konuşma ifadelerini analiz etti.
+ar_120,ar,Arabic,domain_composed,ترجم محرك الترجمة ملخصات أوراق علمية في ظروف صوتية واقعية.
+ar_123,ar,Arabic,domain_composed,قيّمت المراجعة الثنائية أزواج تقييم متعددة اللغات عبر ست لغات مختلفة.
+tr_065,tr,Turkish,domain_composed,Tekrarlanabilir Python betikleriyle i̇ki dilli inceleyici uluslararası seyahat diyaloglarını analiz etti.
+fr_186,fr,French,domain_composed,L'ingénieur logiciel a documenté des phrases de test indépendantes avant de publier les résultats finaux.
+tr_075,tr,Turkish,domain_composed,Gerçekçi akustik koşullar altında kampüs kütüphanesi bağımsız test cümlelerini işledi.
+de_058,de,German,domain_composed,Das Konferenzkomitee übersetzte mehrsprachige Nachrichtenartikel für das wöchentliche Seminar.
+en_011,en,English,curated_natural,Deep neural networks have transformed automatic speech recognition in noisy environments.
+en_154,en,English,domain_composed,The audio recorder verified multilingual news articles before publishing the final benchmark.
+de_110,de,German,domain_composed,Die Übersetzungsmaschine verarbeitete internationale Reisedialoge im Herbstsemester.
+ar_042,ar,Arabic,domain_composed,حلّل الفريق البحثي مقالات إخبارية متعددة اللغات خلال الفصل الدراسي الخريفي.
+en_127,en,English,domain_composed,The translation engine validated scientific abstract collections during the autumn semester.
+ar_156,ar,Arabic,domain_composed,ترجم محرك الترجمة تقارير مشاريع الطلاب دون تدخل يدوي في استخراج الخصائص.
+ar_182,ar,Arabic,domain_composed,شرح الدليل التفاعلي تسجيلات محاضرات صوتية بزمن استجابة منخفض جداً.
+de_099,de,German,domain_composed,Das Auswertungsskript übersetzte zweisprachige Bewertungspaare unter realistischen akustischen Bedingungen.
+en_104,en,English,domain_composed,An online tutorial summarized daily weather bulletins without manual feature engineering.
+en_180,en,English,domain_composed,The software engineer verified noisy microphone transcripts before publishing the final benchmark.
+de_005,de,German,curated_natural,Zeichen-N-Gramme erfassen charakteristische Muster zur Unterscheidung verwandter Sprachen.
+ar_162,ar,Arabic,domain_composed,حلّل الفريق البحثي تعليمات مواعيد طبية بزمن استجابة منخفض جداً.
+tr_051,tr,Turkish,domain_composed,Final sonuçlarını yayınlamadan önce yüksek lisans öğrencisi bilimsel özet koleksiyonlarını analiz etti.
+de_015,de,German,curated_natural,"Die getrennte Bewertung jeder Komponente hilft dabei, Fehler im Gesamtsystem zu lokalisieren."
+en_113,en,English,domain_composed,An online tutorial translated scientific abstract collections for the natural language processing course.
+en_074,en,English,domain_composed,The conference committee translated multilingual news articles for the weekly journal club discussion.
+de_040,de,German,curated_natural,Vielen Dank für Ihre Geduld und Ihr hilfreiches Feedback zu unserem Projektvorschlag.
+es_046,es,Spanish,domain_composed,El ingeniero de software grabó informes de proyectos mediante scripts reproducibles en Python.
+de_119,de,German,domain_composed,Das Auswertungsskript zeichnete auf: historische Handschriftenauszüge zur Analyse wiederkehrender Fehler.
+tr_188,tr,Turkish,domain_composed,Tekrarlanabilir Python betikleriyle ses kayıt cihazı çapraz dilli değerlendirme çiftlerini sınıflandırdı.
+ar_088,ar,Arabic,domain_composed,درّبت عالمة البيانات إعلانات فعاليات جامعية عبر ست لغات مختلفة.
+es_007,es,Spanish,curated_natural,La calidad de la traducción automática se evalúa frecuentemente mediante la métrica BLEU.
+ar_003,ar,Arabic,curated_natural,تقوم نماذج التعرف على الكلام متعددة اللغات بتحويل التسجيلات الصوتية إلى نصوص مكتوبة.
+es_180,es,Spanish,domain_composed,Un tutorial interactivo clasificó diálogos de viaje para el curso de procesamiento del lenguaje.
+de_157,de,German,domain_composed,Ein interaktives Tutorial dokumentierte akademische Seminarnotizen im Herbstsemester.
+en_019,en,English,curated_natural,Regular backups protect experimental datasets and trained model checkpoints from data loss.
+ar_064,ar,Arabic,domain_composed,طوّر مهندس البرمجيات جمل اختبار مستقلة بزمن استجابة منخفض جداً.
+es_019,es,Spanish,curated_natural,Las copias de seguridad periódicas protegen los conjuntos de datos experimentales.
+es_015,es,Spanish,curated_natural,Evaluar cada componente por separado facilita identificar el origen exacto de los errores.
+ar_101,ar,Arabic,domain_composed,راجعت الطالبة مقتطفات مخطوطات تاريخية باستخدام شيفرات بايثون قابلة للتكرار.
+fr_192,fr,French,domain_composed,Notre laboratoire universitaire a traité des résumés scientifiques pour le séminaire hebdomadaire.
+es_072,es,Spanish,domain_composed,La aplicación móvil documentó mensajes de soporte para la discusión semanal del club.
+de_163,de,German,domain_composed,Das Konferenzkomitee zeichnete auf: zweisprachige Bewertungspaare für das wöchentliche Seminar.
+es_169,es,Spanish,domain_composed,El motor de traducción analizó oraciones de prueba independientes para el curso de procesamiento del lenguaje.
+ar_081,ar,Arabic,domain_composed,سجّل جهاز الصوت أزواج تقييم متعددة اللغات في ظروف صوتية واقعية.
+en_120,en,English,domain_composed,The language specialist documented technical benchmark datasets without manual feature engineering.
+es_187,es,Spanish,domain_composed,El grupo de investigación grabó conjuntos de datos técnicos para la discusión semanal del club.
+de_063,de,German,domain_composed,Der Softwareentwickler überprüfte verrauschte Mikrofontranskripte vor der Veröffentlichung der Ergebnisse.
+fr_055,fr,French,domain_composed,Le moteur de traduction a analysé des phrases de test indépendantes pour le cours de traitement du langage.
+en_148,en,English,domain_composed,A graduate student analyzed scientific abstract collections before publishing the final benchmark.
+ar_153,ar,Arabic,domain_composed,وثّق البرنامج التجريبي مقالات إخبارية متعددة اللغات لمناقشة النادي العلمي الأسبوعي.
+en_017,en,English,curated_natural,Short utterances with borrowed words often cause confusion between European languages.
+tr_047,tr,Turkish,domain_composed,Gerçekçi akustik koşullar altında değerlendirme betiği çok dilli haber makalelerini sınıflandırdı.
+es_156,es,Spanish,domain_composed,El grupo de investigación procesó informes de proyectos sin ingeniería manual de características.
+tr_082,tr,Turkish,domain_composed,Tekrarlayan hata örüntülerini bulmak için konuşma modülü sözlü ders kayıtlarını işledi.
+de_079,de,German,domain_composed,Das Aufnahmegerät überprüfte mehrsprachige Nachrichtenartikel vor der Veröffentlichung der Ergebnisse.
+es_102,es,Spanish,domain_composed,El sistema automatizado documentó boletines meteorológicos con muy baja latencia.
+es_034,es,Spanish,curated_natural,Las lluvias intensas provocaron pequeños retrasos en la carretera costera esta mañana.
+de_153,de,German,domain_composed,Die Campusbibliothek analysierte technische Referenzdatensätze zur Analyse wiederkehrender Fehler.
+tr_161,tr,Turkish,domain_composed,Gerçekçi akustik koşullar altında araştırma grubu müşteri destek mesajlarını özetledi.
+de_094,de,German,domain_composed,Die automatisierte Pipeline fasste zusammen: medizinische Terminhinweise für den Kurs zur Sprachverarbeitung.
+en_081,en,English,domain_composed,The software engineer compared spoken lecture recordings across six distinct target languages.
+de_056,de,German,domain_composed,Die mobile Anwendung zeichnete auf: verrauschte Mikrofontranskripte im Herbstsemester.
+de_054,de,German,domain_composed,Eine Datenwissenschaftlerin verglich mehrsprachige Nachrichtenartikel mit sehr geringer Verzögerung.
+de_177,de,German,domain_composed,Ein interaktives Tutorial verglich verrauschte Mikrofontranskripte mit sehr geringer Verzögerung.
+de_033,de,German,curated_natural,"Die Studentinnen arbeiteten zusammen, um ihren Prototyp zu entwerfen und zu testen."
+en_051,en,English,domain_composed,The audio recorder analyzed customer support messages under realistic acoustic conditions.
+en_031,en,English,curated_natural,Text-to-speech synthesis allows translated output to be played back as spoken audio.
+ar_171,ar,Arabic,domain_composed,طوّر مهندس البرمجيات مقتطفات مخطوطات تاريخية لاكتشاف أنماط الأخطاء المتكررة.
+fr_056,fr,French,domain_composed,Le pipeline automatisé a enregistré des résumés scientifiques avant de publier les résultats finaux.
+tr_092,tr,Turkish,domain_composed,Haftalık makale kulübü tartışması için çeviri motoru kampüs etkinlik duyurularını kontrol etti.
+ar_027,ar,Arabic,curated_natural,تزيل مرحلة تنظيف البيانات المسافات الزائدة والأخطاء التنسيقية قبل تدريب النموذج.
+es_126,es,Spanish,domain_composed,El módulo de voz procesó grabaciones de clases para detectar patrones de error.
+fr_062,fr,French,domain_composed,Le script d'évaluation a analysé des notes de séminaire pour le séminaire hebdomadaire.
+de_175,de,German,domain_composed,Unser Universitätslabor validierte unabhängige Testsätze für das wöchentliche Seminar.
+en_116,en,English,domain_composed,The mobile application recorded noisy microphone transcripts during the autumn semester.
+ar_014,ar,Arabic,curated_natural,كم تستغرق رحلة القطار السريع من المدينة المنورة إلى جدة خلال أوقات الذروة؟
+es_132,es,Spanish,domain_composed,Una científica de datos procesó pares de evaluación bilingües antes de publicar los resultados finales.
+de_143,de,German,domain_composed,Ein interaktives Tutorial validierte kurze Alltagsgespräche vor der Veröffentlichung der Ergebnisse.
+es_089,es,Spanish,domain_composed,Una estudiante de posgrado clasificó anuncios universitarios durante el semestre de otoño.
+fr_130,fr,French,domain_composed,Le comité de conférence a vérifié des rapports de projet pour repérer les erreurs récurrentes.
+en_156,en,English,domain_composed,The audio recorder compared medical appointment instructions across six distinct target languages.
+tr_038,tr,Turkish,curated_natural,Doktor bol su içmeyi ve her gece sekiz saat düzenli uyumayı tavsiye etti.
+en_077,en,English,domain_composed,The research group summarized customer support messages under realistic acoustic conditions.
+es_191,es,Spanish,domain_composed,Una científica de datos analizó anuncios universitarios mediante scripts reproducibles en Python.
+tr_126,tr,Turkish,domain_composed,Gerçekçi akustik koşullar altında değerlendirme betiği çapraz dilli değerlendirme çiftlerini çevirdi.
+ar_096,ar,Arabic,domain_composed,نظّمت مكتبة الجامعة رسائل دعم فني لمقرر معالجة اللغات الطبيعية.
+en_038,en,English,curated_natural,The doctor advised drinking plenty of water and getting eight hours of sleep.
+tr_077,tr,Turkish,domain_composed,Altı farklı dil genelinde konuşma modülü bağımsız test cümlelerini kontrol etti.
+ar_006,ar,Arabic,curated_natural,هل يمكنك اقتراح مكتبة هادئة بالقرب من مبنى كلية علوم وهندسة الحاسب للمذاكرة؟
+en_034,en,English,curated_natural,Heavy rainfall caused minor delays on the coastal highway earlier this morning.
+es_185,es,Spanish,domain_composed,El script de evaluación grabó extractos históricos para detectar patrones de error.
+fr_113,fr,French,domain_composed,L'ingénieur logiciel a validé des paires de traduction dans six langues distinctes.
+fr_112,fr,French,domain_composed,Le groupe de recherche a documenté des dialogues de voyage dans des conditions acoustiques réelles.
+en_027,en,English,curated_natural,"Data cleaning removes duplicate whitespace, broken encodings, and formatting artifacts."
+fr_083,fr,French,domain_composed,La spécialiste linguistique a classifié des rapports de projet pendant le semestre d'automne.
+ar_198,ar,Arabic,domain_composed,راجعت الطالبة عبارات محادثة قصيرة لمقرر معالجة اللغات الطبيعية.
+es_188,es,Spanish,domain_composed,Nuestro laboratorio universitario clasificó boletines meteorológicos bajo condiciones acústicas reales.
+ar_046,ar,Arabic,domain_composed,حلّل الفريق البحثي عبارات محادثة قصيرة لمناقشة النادي العلمي الأسبوعي.
+es_107,es,Spanish,domain_composed,La aplicación móvil analizó grabaciones de clases para el curso de procesamiento del lenguaje.
+tr_024,tr,Turkish,curated_natural,Lütfen ses kaydı testi sırasında mikrofona yavaş ve anlaşılır bir şekilde konuşun.
+es_067,es,Spanish,domain_composed,El ingeniero de software comparó grabaciones de clases en seis idiomas diferentes.
+de_047,de,German,domain_composed,Das Sprachmodul überprüfte unabhängige Testsätze in sechs verschiedenen Sprachen.
+fr_071,fr,French,domain_composed,Le groupe de recherche a résumé des messages d'assistance dans des conditions acoustiques réelles.
+ar_178,ar,Arabic,domain_composed,ترجم محرك الترجمة رسائل دعم فني عبر ست لغات مختلفة.
+ar_129,ar,Arabic,domain_composed,وثّق البرنامج التجريبي نصوص ميكروفون تحتوي على ضوضاء عبر ست لغات مختلفة.
+en_150,en,English,domain_composed,A graduate student processed customer support messages with minimal processing latency.
+ar_164,ar,Arabic,domain_composed,اعتمدت لجنة المؤتمر ملاحظات ندوات أكاديمية قبل نشر النتائج النهائية.
+es_013,es,Spanish,curated_natural,El hospital implementó un sistema digital de citas para reducir el tiempo de espera.
+tr_087,tr,Turkish,domain_composed,Düşük gecikme süresiyle yazılım mühendisi bilimsel özet koleksiyonlarını özetledi.
+en_141,en,English,domain_composed,The research group documented international travel dialogues under realistic acoustic conditions.
+tr_076,tr,Turkish,domain_composed,Tekrarlanabilir Python betikleriyle yazılım mühendisi kısa konuşma ifadelerini çevirdi.
+tr_139,tr,Turkish,domain_composed,Doğal dil işleme dersi için yüksek lisans öğrencisi günlük hava durumu bültenlerini kaydetti.
+en_008,en,English,curated_natural,The weather forecast predicts clear skies and mild temperatures throughout the weekend.
+es_016,es,Spanish,curated_natural,En la cafetería del campus sirven café recién hecho y pan caliente todas las mañanas.
+en_092,en,English,domain_composed,A graduate student documented cross-lingual evaluation pairs without manual feature engineering.
+en_185,en,English,domain_composed,The software engineer documented held-out test sentences before publishing the final benchmark.
+en_117,en,English,domain_composed,The speech module verified held-out test sentences across six distinct target languages.
+es_028,es,Spanish,curated_natural,La exposición del museo muestra manuscritos históricos escritos en árabe clásico y latín.
+tr_002,tr,Turkish,curated_natural,"Öğrenci, final araştırma makalesini cumartesi akşamı son teslim tarihinden önce gönderdi."
+fr_138,fr,French,domain_composed,Le comité de conférence a documenté de courtes phrases parlées pour repérer les erreurs récurrentes.
+en_145,en,English,domain_composed,The speech module compared student project reports under realistic acoustic conditions.
+de_068,de,German,domain_composed,Eine Masterstudentin dokumentierte zweisprachige Bewertungspaare ohne manuelle Merkmalsextraktion.
+de_001,de,German,curated_natural,"Die Verarbeitung natürlicher Sprache ermöglicht es Computern, menschliche Sprache zu verstehen."
+ar_102,ar,Arabic,domain_composed,اعتمدت لجنة المؤتمر مقتطفات مخطوطات تاريخية لمقرر معالجة اللغات الطبيعية.
+es_032,es,Spanish,curated_natural,La actualización de software corrigió varios fallos de seguridad y mejoró la batería.
+de_172,de,German,domain_composed,Die mobile Anwendung übersetzte unabhängige Testsätze ohne manuelle Merkmalsextraktion.
+es_150,es,Spanish,domain_composed,Una estudiante de posgrado verificó extractos históricos durante el semestre de otoño.
+es_101,es,Spanish,domain_composed,El motor de traducción resumió pares de evaluación bilingües para detectar patrones de error.
+tr_114,tr,Turkish,domain_composed,Düşük gecikme süresiyle dil uzmanı tıbbi randevu talimatlarını analiz etti.
+ar_075,ar,Arabic,domain_composed,اعتمدت لجنة المؤتمر تعليمات مواعيد طبية بزمن استجابة منخفض جداً.
+de_184,de,German,domain_composed,Die automatisierte Pipeline überprüfte akademische Seminarnotizen mit sehr geringer Verzögerung.
+de_048,de,German,domain_composed,Die Campusbibliothek klassifizierte akademische Seminarnotizen mit reproduzierbaren Python-Skripten.
+en_099,en,English,domain_composed,Our university lab processed scientific abstract collections for the weekly journal club discussion.
+fr_063,fr,French,domain_composed,Le groupe de recherche a enregistré des jeux de données techniques pour le séminaire hebdomadaire.
+es_109,es,Spanish,domain_composed,La grabadora de audio procesó boletines meteorológicos en seis idiomas diferentes.
+en_129,en,English,domain_composed,The translation engine verified campus event announcements for the weekly journal club discussion.
+ar_187,ar,Arabic,domain_composed,طوّر مهندس البرمجيات تسجيلات محاضرات صوتية عبر ست لغات مختلفة.
+tr_142,tr,Turkish,domain_composed,Tekrarlanabilir Python betikleriyle konuşma modülü uluslararası seyahat diyaloglarını özetledi.
+ar_033,ar,Arabic,curated_natural,تعاونت الطالبتان في تصميم وتنفيذ واختبار النموذج الأولي للنظام البرمجي.
+es_023,es,Spanish,curated_natural,Los proyectos de energía solar renovable crecen rápidamente en regiones soleadas.
+tr_120,tr,Turkish,domain_composed,Tekrarlayan hata örüntülerini bulmak için değerlendirme betiği kampüs etkinlik duyurularını karşılaştırdı.
+es_120,es,Spanish,domain_composed,Un tutorial interactivo tradujo resúmenes científicos para el curso de procesamiento del lenguaje.
+tr_073,tr,Turkish,domain_composed,Altı farklı dil genelinde yazılım mühendisi çapraz dilli değerlendirme çiftlerini doğruladı.
+en_177,en,English,domain_composed,The conference committee classified spoken lecture recordings to identify recurring error patterns.
+es_151,es,Spanish,domain_composed,La grabadora de audio documentó grabaciones de clases antes de publicar los resultados finales.
+de_112,de,German,domain_composed,Das Sprachmodul dokumentierte wissenschaftliche Zusammenfassungen mit reproduzierbaren Python-Skripten.
+fr_111,fr,French,domain_composed,Une scientifique des données a comparé des articles multilingues avec une faible latence.
+de_014,de,German,curated_natural,Wie lange dauert die Zugfahrt zum Hauptbahnhof während der Hauptverkehrszeit am Morgen?
+ar_098,ar,Arabic,domain_composed,وثّق البرنامج التجريبي إعلانات فعاليات جامعية خلال الفصل الدراسي الخريفي.
+es_125,es,Spanish,domain_composed,El módulo de voz analizó pares de evaluación bilingües para detectar patrones de error.
+fr_114,fr,French,domain_composed,Le moteur de traduction a validé des résumés scientifiques pendant le semestre d'automne.
+fr_029,fr,French,curated_natural,La validation croisée fournit une estimation fiable de la précision sur de nouvelles données.
+ar_155,ar,Arabic,domain_composed,سجّل جهاز الصوت ملخصات أوراق علمية لمقرر معالجة اللغات الطبيعية.
+ar_008,ar,Arabic,curated_natural,تتوقع الأرصاد الجوية سماءً صافية ودرجات حرارة معتدلة طوال عطلة نهاية الأسبوع.
+en_114,en,English,domain_composed,An automated pipeline validated technical benchmark datasets across six distinct target languages.
+es_043,es,Spanish,domain_composed,El grupo de investigación analizó artículos periodísticos multilingües durante el semestre de otoño.
+es_041,es,Spanish,domain_composed,La especialista lingüística resumió transcripciones con ruido para la discusión semanal del club.
+de_039,de,German,curated_natural,Statistische Sprachmodelle schätzen die Wahrscheinlichkeit von Wort- und Zeichenfolgen.
+de_105,de,German,domain_composed,Das Konferenzkomitee überprüfte studentische Projektberichte zur Analyse wiederkehrender Fehler.
+ar_052,ar,Arabic,domain_composed,قيّمت المراجعة الثنائية مقالات إخبارية متعددة اللغات باستخدام شيفرات بايثون قابلة للتكرار.
+ar_165,ar,Arabic,domain_composed,اختبر مختبر الجامعة تسجيلات محاضرات صوتية لمناقشة النادي العلمي الأسبوعي.
+tr_067,tr,Turkish,domain_composed,Haftalık makale kulübü tartışması için üniversite laboratuvarımız bağımsız test cümlelerini doğruladı.
+tr_022,tr,Turkish,curated_natural,"Öğretim üyesi, karışıklık matrisinin sistematik sınıflandırma hatalarını nasıl gösterdiğini açıkladı."
+fr_075,fr,French,domain_composed,Le script d'évaluation a traduit des paires de traduction dans des conditions acoustiques réelles.
+ar_188,ar,Arabic,domain_composed,فحصت المتخصصة اللغوية مقتطفات مخطوطات تاريخية قبل نشر النتائج النهائية.
+tr_132,tr,Turkish,domain_composed,Tekrarlanabilir Python betikleriyle ses kayıt cihazı kampüs etkinlik duyurularını kaydetti.
+es_115,es,Spanish,domain_composed,El script de evaluación validó boletines meteorológicos para la discusión semanal del club.
+de_019,de,German,curated_natural,Regelmäßige Sicherungskopien schützen experimentelle Datensätze vor unerwartetem Datenverlust.
+ar_169,ar,Arabic,domain_composed,حلّل الفريق البحثي مجموعات بيانات معيارية تقنية لاكتشاف أنماط الأخطاء المتكررة.
+en_124,en,English,domain_composed,A data scientist documented noisy microphone transcripts during the autumn semester.
+tr_034,tr,Turkish,curated_natural,Şiddetli yağış bu sabah sahil otoyolunda küçük trafik gecikmelerine neden oldu.
+en_098,en,English,domain_composed,The evaluation script classified multilingual news articles under realistic acoustic conditions.
+ar_065,ar,Arabic,domain_composed,وثّق البرنامج التجريبي أزواج تقييم متعددة اللغات دون تدخل يدوي في استخراج الخصائص.
+de_043,de,German,domain_composed,Die Sprachwissenschaftlerin überprüfte kurze Alltagsgespräche ohne manuelle Merkmalsextraktion.
+fr_129,fr,French,domain_composed,Le moteur de traduction a documenté des extraits historiques pour repérer les erreurs récurrentes.
+tr_012,tr,Turkish,curated_natural,Araştırma ekibimiz çok dilli metinlerde Naive Bayes ve lojistik regresyon modellerini karşılaştırdı.
+es_131,es,Spanish,domain_composed,El módulo de voz grabó frases conversacionales cortas bajo condiciones acústicas reales.
+fr_163,fr,French,domain_composed,L'enregistreur audio a résumé des rapports de projet avec une faible latence.
+de_176,de,German,domain_composed,Eine zweisprachige Prüferin validierte Kundensupport-Nachrichten mit reproduzierbaren Python-Skripten.
+tr_103,tr,Turkish,domain_composed,Haftalık makale kulübü tartışması için araştırma grubu gürültülü mikrofon dökümlerini çevirdi.
+en_133,en,English,domain_composed,Our university lab compared international travel dialogues for the weekly journal club discussion.
+es_163,es,Spanish,domain_composed,Una revisora bilingüe documentó artículos periodísticos multilingües para el curso de procesamiento del lenguaje.
+en_109,en,English,domain_composed,An online tutorial compared noisy microphone transcripts with minimal processing latency.
+es_029,es,Spanish,curated_natural,La validación cruzada ofrece una estimación confiable de la precisión en datos nuevos.
+tr_183,tr,Turkish,domain_composed,Gerçekçi akustik koşullar altında ses kayıt cihazı müşteri destek mesajlarını analiz etti.
+es_164,es,Spanish,domain_composed,La grabadora de audio resumió informes de proyectos con muy baja latencia.
+es_008,es,Spanish,curated_natural,El pronóstico del tiempo anuncia cielos despejados y temperaturas agradables el fin de semana.
+tr_031,tr,Turkish,curated_natural,Metinden sese sentezleme teknolojisi çevrilen sonucun sesli olarak dinlenmesini sağlar.
+en_173,en,English,domain_composed,The campus library summarized campus event announcements before publishing the final benchmark.
+es_106,es,Spanish,domain_composed,Una revisora bilingüe clasificó extractos históricos con muy baja latencia.
+fr_110,fr,French,domain_composed,Une scientifique des données a traduit des rapports de projet avec une faible latence.
+tr_108,tr,Turkish,domain_composed,Düşük gecikme süresiyle etkileşimli kılavuz gürültülü mikrofon dökümlerini karşılaştırdı.
+de_049,de,German,domain_composed,Eine zweisprachige Prüferin klassifizierte historische Handschriftenauszüge mit sehr geringer Verzögerung.
+ar_038,ar,Arabic,curated_natural,نصح الطبيب بشرب كمية كافية من الماء والحصول على ثماني ساعات من النوم يومياً.
+ar_185,ar,Arabic,domain_composed,نسخت وحدة الصوت حوارات سفر دولية بزمن استجابة منخفض جداً.
+tr_061,tr,Turkish,domain_composed,Tekrarlanabilir Python betikleriyle i̇ki dilli inceleyici akademik seminer notlarını işledi.
+tr_181,tr,Turkish,domain_composed,Manuel özellik çıkarımı olmadan araştırma grubu öğrenci proje raporlarını işledi.
+tr_151,tr,Turkish,domain_composed,Düşük gecikme süresiyle ses kayıt cihazı öğrenci proje raporlarını özetledi.
+en_045,en,English,domain_composed,A data scientist summarized held-out test sentences during the autumn semester.
+en_126,en,English,domain_composed,The translation engine analyzed held-out test sentences for the natural language processing course.
+es_200,es,Spanish,domain_composed,Un tutorial interactivo analizó informes de proyectos antes de publicar los resultados finales.
+de_032,de,German,curated_natural,Das Software-Update behob mehrere Sicherheitslücken und verbesserte die Akkulaufzeit.
+de_195,de,German,domain_composed,Das Auswertungsskript verarbeitete medizinische Terminhinweise zur Analyse wiederkehrender Fehler.
+ar_175,ar,Arabic,domain_composed,نفّذ التطبيق الذكي أزواج تقييم متعددة اللغات بزمن استجابة منخفض جداً.
+es_162,es,Spanish,domain_composed,La aplicación móvil clasificó resúmenes científicos sin ingeniería manual de características.
+ar_024,ar,Arabic,curated_natural,يرجى التحدث بوضوح وبسرعة معتدلة أمام الميكروفون أثناء اختبار التسجيل الصوتي.
+fr_105,fr,French,domain_composed,L'application mobile a validé des rapports de projet pour le cours de traitement du langage.
+tr_039,tr,Turkish,curated_natural,İstatistiksel dil modelleri kelime veya karakter dizilerinin olasılığını tahmin eder.
+ar_197,ar,Arabic,domain_composed,طوّر مهندس البرمجيات نصوص ميكروفون تحتوي على ضوضاء قبل نشر النتائج النهائية.
+ar_076,ar,Arabic,domain_composed,نفّذ التطبيق الذكي إعلانات فعاليات جامعية قبل نشر النتائج النهائية.
+de_095,de,German,domain_composed,Der Softwareentwickler übersetzte kurze Alltagsgespräche mit reproduzierbaren Python-Skripten.
+tr_144,tr,Turkish,domain_composed,Düşük gecikme süresiyle veri bilimci çok dilli haber makalelerini karşılaştırdı.
+fr_141,fr,French,domain_composed,Une étudiante diplômée a vérifié des extraits historiques pendant le semestre d'automne.
+tr_140,tr,Turkish,domain_composed,Haftalık makale kulübü tartışması için dil uzmanı gürültülü mikrofon dökümlerini özetledi.
+es_122,es,Spanish,domain_composed,El ingeniero de software verificó transcripciones con ruido antes de publicar los resultados finales.
+ar_176,ar,Arabic,domain_composed,طوّر مهندس البرمجيات مقالات إخبارية متعددة اللغات في ظروف صوتية واقعية.
+en_091,en,English,domain_composed,A bilingual reviewer processed academic seminar notes using reproducible Python scripts.
+de_122,de,German,domain_composed,Der Softwareentwickler validierte zweisprachige Bewertungspaare in sechs verschiedenen Sprachen.
+en_079,en,English,domain_composed,An online tutorial recorded held-out test sentences for the natural language processing course.
+tr_174,tr,Turkish,domain_composed,Altı farklı dil genelinde üniversite laboratuvarımız tarihi el yazması bölümlerini özetledi.
+ar_036,ar,Arabic,curated_natural,عفواً، هل تتوقف هذه الحافلة بالقرب من محطة القطار المركزية أم بوابة الجامعة؟
+fr_178,fr,French,domain_composed,L'ingénieur logiciel a comparé des enregistrements de cours dans six langues distinctes.
+ar_126,ar,Arabic,domain_composed,ترجم محرك الترجمة تسجيلات محاضرات صوتية خلال الفصل الدراسي الخريفي.
+en_186,en,English,domain_composed,The audio recorder documented spoken lecture recordings before publishing the final benchmark.
+ar_022,ar,Arabic,curated_natural,شرحت الأستاذة كيف تكشف مصفوفة الالتباس عن الأخطاء المتكررة بين الفئات المختلفة.
+tr_184,tr,Turkish,domain_composed,Düşük gecikme süresiyle dil uzmanı kampüs etkinlik duyurularını doğruladı.
+es_040,es,Spanish,curated_natural,Muchas gracias por su paciencia y por sus valiosos comentarios sobre nuestra propuesta.
+es_157,es,Spanish,domain_composed,El módulo de voz clasificó transcripciones con ruido en seis idiomas diferentes.
+es_066,es,Spanish,domain_composed,El ingeniero de software procesó artículos periodísticos multilingües en seis idiomas diferentes.
+fr_035,fr,French,curated_natural,"La précision, le rappel et le score F1 offrent une vue équilibrée par classe."
+es_197,es,Spanish,domain_composed,La biblioteca del campus tradujo mensajes de soporte en seis idiomas diferentes.
+en_175,en,English,domain_composed,The campus library recorded international travel dialogues across six distinct target languages.
+ar_132,ar,Arabic,domain_composed,طوّر مهندس البرمجيات إعلانات فعاليات جامعية لمناقشة النادي العلمي الأسبوعي.
+ar_060,ar,Arabic,domain_composed,راجعت الطالبة مقالات إخبارية متعددة اللغات قبل نشر النتائج النهائية.
+en_036,en,English,curated_natural,"Excuse me, does this bus stop near the central train station or the university gate?"
+tr_167,tr,Turkish,domain_composed,Güz döneminde çeviri motoru bilimsel özet koleksiyonlarını doğruladı.
+fr_176,fr,French,domain_composed,L'application mobile a analysé des enregistrements de cours pour le cours de traitement du langage.
+fr_180,fr,French,domain_composed,Le script d'évaluation a enregistré des extraits historiques pour repérer les erreurs récurrentes.
+ar_073,ar,Arabic,domain_composed,شرح الدليل التفاعلي جمل اختبار مستقلة دون تدخل يدوي في استخراج الخصائص.
+en_178,en,English,domain_composed,The research group verified scientific abstract collections to identify recurring error patterns.
+en_022,en,English,curated_natural,The professor explained how confusion matrices reveal systematic classification mistakes.
+fr_001,fr,French,curated_natural,Le traitement automatique du langage naturel permet aux ordinateurs de comprendre le texte.
+ar_090,ar,Arabic,domain_composed,نظّمت مكتبة الجامعة تسجيلات محاضرات صوتية في ظروف صوتية واقعية.
+tr_070,tr,Turkish,domain_composed,Tekrarlanabilir Python betikleriyle kampüs kütüphanesi akademik seminer notlarını sınıflandırdı.
+tr_189,tr,Turkish,domain_composed,Final sonuçlarını yayınlamadan önce otomatik işlem hattı müşteri destek mesajlarını sınıflandırdı.
+es_082,es,Spanish,domain_composed,La biblioteca del campus analizó conjuntos de datos técnicos para detectar patrones de error.
+de_071,de,German,domain_composed,Die Forschungsgruppe dokumentierte internationale Reisedialoge unter realistischen akustischen Bedingungen.
+tr_134,tr,Turkish,domain_composed,Tekrarlanabilir Python betikleriyle kampüs kütüphanesi günlük hava durumu bültenlerini kontrol etti.
+es_025,es,Spanish,curated_natural,Los traductores neuronales modernos conservan mejor el significado y la fluidez natural.
+de_093,de,German,domain_composed,Die Campusbibliothek verglich wissenschaftliche Zusammenfassungen unter realistischen akustischen Bedingungen.
+ar_196,ar,Arabic,domain_composed,اختبر مختبر الجامعة نصوص ميكروفون تحتوي على ضوضاء في ظروف صوتية واقعية.
+ar_157,ar,Arabic,domain_composed,راجعت الطالبة تعليمات مواعيد طبية عبر ست لغات مختلفة.
+de_012,de,German,curated_natural,Unser Forschungsteam verglich Naive Bayes und logistische Regression auf mehrsprachigen Texten.
+es_017,es,Spanish,curated_natural,Las frases cortas con palabras prestadas suelen generar confusión entre idiomas europeos.
+es_091,es,Spanish,domain_composed,Una científica de datos documentó transcripciones con ruido durante el semestre de otoño.
+tr_072,tr,Turkish,domain_composed,Manuel özellik çıkarımı olmadan çeviri motoru günlük hava durumu bültenlerini çevirdi.
+de_132,de,German,domain_composed,Die Übersetzungsmaschine dokumentierte historische Handschriftenauszüge zur Analyse wiederkehrender Fehler.
+de_123,de,German,domain_composed,Der Softwareentwickler verarbeitete mehrsprachige Nachrichtenartikel in sechs verschiedenen Sprachen.
+en_039,en,English,curated_natural,Statistical language models estimate the probability of a sequence of words or characters.
+en_102,en,English,domain_composed,A data scientist processed cross-lingual evaluation pairs before publishing the final benchmark.
+tr_157,tr,Turkish,domain_composed,Tekrarlayan hata örüntülerini bulmak için konferans komitesi öğrenci proje raporlarını kontrol etti.
+es_044,es,Spanish,domain_composed,Nuestro laboratorio universitario procesó resúmenes científicos para la discusión semanal del club.
+en_193,en,English,domain_composed,A graduate student validated international travel dialogues with minimal processing latency.
+fr_065,fr,French,domain_composed,L'enregistreur audio a traité des bulletins météorologiques dans six langues distinctes.
+ar_147,ar,Arabic,domain_composed,شرح الدليل التفاعلي عبارات محادثة قصيرة لمقرر معالجة اللغات الطبيعية.
+ar_095,ar,Arabic,domain_composed,ترجم محرك الترجمة إعلانات فعاليات جامعية بزمن استجابة منخفض جداً.
+fr_090,fr,French,domain_composed,Une étudiante diplômée a analysé des résumés scientifiques avant de publier les résultats finaux.
+es_014,es,Spanish,curated_natural,¿Cuánto dura el viaje en tren hasta la estación central durante las horas pico?
+tr_176,tr,Turkish,domain_composed,Doğal dil işleme dersi için i̇ki dilli inceleyici çok dilli haber makalelerini belgeledi.
+ar_097,ar,Arabic,domain_composed,اختبر مختبر الجامعة عبارات محادثة قصيرة لاكتشاف أنماط الأخطاء المتكررة.
+de_193,de,German,domain_composed,Die Forschungsgruppe verglich kurze Alltagsgespräche für das wöchentliche Seminar.
+de_026,de,German,curated_natural,Sie bestellte eine Tasse grünen Tee und prüfte vor der Vorlesung ihre Präsentationsfolien.
+fr_126,fr,French,domain_composed,L'ingénieur logiciel a résumé des résumés scientifiques avec une faible latence.
+fr_020,fr,French,curated_natural,Tournez à gauche au feu rouge et marchez tout droit jusqu'à la place principale.
+fr_160,fr,French,domain_composed,Une scientifique des données a vérifié des jeux de données techniques pour le cours de traitement du langage.
+fr_109,fr,French,domain_composed,Notre laboratoire universitaire a validé des phrases de test indépendantes pour le séminaire hebdomadaire.
+ar_168,ar,Arabic,domain_composed,نظّمت مكتبة الجامعة مجموعات بيانات معيارية تقنية باستخدام شيفرات بايثون قابلة للتكرار.
+ar_183,ar,Arabic,domain_composed,سجّل جهاز الصوت جمل اختبار مستقلة بزمن استجابة منخفض جداً.
+tr_057,tr,Turkish,domain_composed,Altı farklı dil genelinde konuşma modülü teknik kıyaslama veri kümelerini çevirdi.
+de_126,de,German,domain_composed,Die Forschungsgruppe fasste zusammen: Kundensupport-Nachrichten unter realistischen akustischen Bedingungen.
+ar_111,ar,Arabic,domain_composed,درّبت عالمة البيانات نصوص ميكروفون تحتوي على ضوضاء خلال الفصل الدراسي الخريفي.
+tr_048,tr,Turkish,domain_composed,Haftalık makale kulübü tartışması için üniversite laboratuvarımız uluslararası seyahat diyaloglarını karşılaştırdı.
+en_189,en,English,domain_composed,The conference committee summarized technical benchmark datasets under realistic acoustic conditions.
+fr_182,fr,French,domain_composed,La spécialiste linguistique a enregistré des articles multilingues pendant le semestre d'automne.
+tr_036,tr,Turkish,curated_natural,"Affedersiniz, bu otobüs merkez istasyonun veya üniversite kapısının yakınında duruyor mu?"
+es_129,es,Spanish,domain_composed,El motor de traducción clasificó instrucciones de citas médicas para la discusión semanal del club.
+ar_039,ar,Arabic,curated_natural,تقدر النماذج اللغوية الإحصائية احتمالية ظهور تسلسل معين من الكلمات أو الحروف.
+es_117,es,Spanish,domain_composed,La biblioteca del campus documentó instrucciones de citas médicas mediante scripts reproducibles en Python.
+fr_086,fr,French,domain_composed,Notre laboratoire universitaire a enregistré des messages d'assistance pour repérer les erreurs récurrentes.
+de_024,de,German,curated_natural,Bitte sprechen Sie während des Audiotests langsam und deutlich in das Mikrofon.
+de_106,de,German,domain_composed,Die automatisierte Pipeline analysierte kurze Alltagsgespräche in sechs verschiedenen Sprachen.
+ar_143,ar,Arabic,domain_composed,وثّق البرنامج التجريبي تقارير مشاريع الطلاب لاكتشاف أنماط الأخطاء المتكررة.
+tr_042,tr,Turkish,domain_composed,Altı farklı dil genelinde otomatik işlem hattı teknik kıyaslama veri kümelerini doğruladı.
+en_130,en,English,domain_composed,A data scientist classified short conversational phrases for the natural language processing course.
+fr_196,fr,French,domain_composed,Une scientifique des données a classifié de courtes phrases parlées pour le cours de traitement du langage.
+fr_181,fr,French,domain_composed,Le module vocal a traité des enregistrements de cours pour repérer les erreurs récurrentes.
+de_192,de,German,domain_composed,Eine Masterstudentin überprüfte historische Handschriftenauszüge im Herbstsemester.
+es_145,es,Spanish,domain_composed,El sistema automatizado verificó notas de seminario con muy baja latencia.
+fr_200,fr,French,domain_composed,Le module vocal a analysé des paires de traduction pour repérer les erreurs récurrentes.
+en_032,en,English,curated_natural,The software update fixed several security vulnerabilities and improved battery life.
+en_042,en,English,domain_composed,The research group classified held-out test sentences to identify recurring error patterns.
+de_052,de,German,domain_composed,Die mobile Anwendung fasste zusammen: akademische Seminarnotizen für das wöchentliche Seminar.
+tr_062,tr,Turkish,domain_composed,Altı farklı dil genelinde konuşma modülü gürültülü mikrofon dökümlerini sınıflandırdı.
+es_143,es,Spanish,domain_composed,La especialista lingüística documentó conjuntos de datos técnicos sin ingeniería manual de características.
+en_054,en,English,domain_composed,An automated pipeline analyzed short conversational phrases across six distinct target languages.
+en_020,en,English,curated_natural,Turn left at the traffic light and walk straight until you reach the main square.
+de_194,de,German,domain_composed,Das Konferenzkomitee verglich historische Handschriftenauszüge ohne manuelle Merkmalsextraktion.
+de_087,de,German,domain_composed,Der Softwareentwickler verglich gesprochene Vorlesungsaufnahmen in sechs verschiedenen Sprachen.
+ar_059,ar,Arabic,domain_composed,اختبر مختبر الجامعة إعلانات فعاليات جامعية لمقرر معالجة اللغات الطبيعية.
+fr_032,fr,French,curated_natural,La mise à jour logicielle a corrigé plusieurs failles de sécurité et amélioré l'autonomie.
+ar_085,ar,Arabic,domain_composed,سجّل جهاز الصوت رسائل دعم فني خلال الفصل الدراسي الخريفي.
+de_082,de,German,domain_composed,Die Forschungsgruppe überprüfte wissenschaftliche Zusammenfassungen zur Analyse wiederkehrender Fehler.
+ar_146,ar,Arabic,domain_composed,اعتمدت لجنة المؤتمر مجموعات بيانات معيارية تقنية لاكتشاف أنماط الأخطاء المتكررة.
+es_085,es,Spanish,domain_composed,El sistema automatizado procesó transcripciones con ruido mediante scripts reproducibles en Python.
+de_135,de,German,domain_composed,Das Auswertungsskript validierte tägliche Wetterberichte für das wöchentliche Seminar.
+ar_017,ar,Arabic,curated_natural,تسبب العبارات القصيرة والكلمات الدخيلة أحياناً التباساً في تحديد اللغة بدقة.
+ar_136,ar,Arabic,domain_composed,نسخت وحدة الصوت أزواج تقييم متعددة اللغات لمناقشة النادي العلمي الأسبوعي.
+es_138,es,Spanish,domain_composed,El script de evaluación resumió frases conversacionales cortas en seis idiomas diferentes.
+ar_067,ar,Arabic,domain_composed,درّبت عالمة البيانات تسجيلات محاضرات صوتية قبل نشر النتائج النهائية.
+de_023,de,German,curated_natural,Projekte für erneuerbare Solarenergie wachsen in sonnenreichen Regionen sehr schnell.
+tr_159,tr,Turkish,domain_composed,Final sonuçlarını yayınlamadan önce otomatik işlem hattı bilimsel özet koleksiyonlarını kaydetti.
+fr_073,fr,French,domain_composed,La spécialiste linguistique a comparé des paires de traduction pour le cours de traitement du langage.
+tr_027,tr,Turkish,curated_natural,Veri temizleme aşaması gereksiz boşlukları ve tutarsız biçimlendirme hatalarını giderir.
+fr_039,fr,French,curated_natural,Les modèles de langue statistiques estiment la probabilité d'une séquence de caractères.
+en_086,en,English,domain_composed,A data scientist verified technical benchmark datasets for the natural language processing course.
+fr_146,fr,French,domain_composed,La bibliothèque du campus a enregistré des dialogues de voyage dans six langues distinctes.
+fr_004,fr,French,curated_natural,Veuillez traduire ce document technique en arabe et vérifier attentivement la terminologie.
+en_028,en,English,curated_natural,The museum exhibition showcases manuscripts written in classical Arabic and Latin.
+es_079,es,Spanish,domain_composed,La especialista lingüística procesó extractos históricos para el curso de procesamiento del lenguaje.
+tr_054,tr,Turkish,domain_composed,Manuel özellik çıkarımı olmadan çeviri motoru akademik seminer notlarını kaydetti.
+en_170,en,English,domain_composed,The translation engine summarized cross-lingual evaluation pairs to identify recurring error patterns.
+fr_015,fr,French,curated_natural,Évaluer chaque composant séparément aide les chercheurs à identifier l'origine des erreurs.
+ar_145,ar,Arabic,domain_composed,سجّل جهاز الصوت تسجيلات محاضرات صوتية عبر ست لغات مختلفة.
+fr_169,fr,French,domain_composed,Le moteur de traduction a classifié des consignes médicales pour le séminaire hebdomadaire.
+en_030,en,English,curated_natural,Where can I buy a SIM card with mobile data at the airport terminal?
+de_155,de,German,domain_composed,Das Aufnahmegerät klassifizierte zweisprachige Bewertungspaare mit reproduzierbaren Python-Skripten.
+es_103,es,Spanish,domain_composed,El comité de la conferencia documentó frases conversacionales cortas para detectar patrones de error.
+ar_080,ar,Arabic,domain_composed,اعتمدت لجنة المؤتمر أزواج تقييم متعددة اللغات خلال الفصل الدراسي الخريفي.
+es_024,es,Spanish,curated_natural,Por favor habla despacio y con claridad frente al micrófono durante la prueba de audio.
+fr_100,fr,French,domain_composed,Le script d'évaluation a validé des bulletins météorologiques pour le séminaire hebdomadaire.
+ar_026,ar,Arabic,curated_natural,طلبت كوباً من الشاي الأخضر وراجعت شرائح العرض التقديمي قبل بدء المحاضرة.
+es_100,es,Spanish,domain_composed,El módulo de voz resumió diálogos de viaje mediante scripts reproducibles en Python.
+de_169,de,German,domain_composed,Ein interaktives Tutorial verarbeitete technische Referenzdatensätze mit sehr geringer Verzögerung.
+de_139,de,German,domain_composed,Das Sprachmodul zeichnete auf: kurze Alltagsgespräche unter realistischen akustischen Bedingungen.
+ar_106,ar,Arabic,domain_composed,اعتمدت لجنة المؤتمر تقارير مشاريع الطلاب لمناقشة النادي العلمي الأسبوعي.
+ar_161,ar,Arabic,domain_composed,راجعت الطالبة تسجيلات محاضرات صوتية بزمن استجابة منخفض جداً.
+tr_078,tr,Turkish,domain_composed,Tekrarlanabilir Python betikleriyle i̇ki dilli inceleyici müşteri destek mesajlarını doğruladı.
+de_111,de,German,domain_composed,Die Übersetzungsmaschine übersetzte tägliche Wetterberichte ohne manuelle Merkmalsextraktion.
+ar_190,ar,Arabic,domain_composed,نفّذ التطبيق الذكي نشرات طقس يومية باستخدام شيفرات بايثون قابلة للتكرار.
+en_021,en,English,curated_natural,Acoustic noise and speaker accents remain challenging factors for speech transcription.
+ar_199,ar,Arabic,domain_composed,فحصت المتخصصة اللغوية مقالات إخبارية متعددة اللغات بزمن استجابة منخفض جداً.
+tr_025,tr,Turkish,curated_natural,Modern sinirsel çeviri sistemleri anlamı ve akıcılığı eski yöntemlere göre daha iyi korur.
+ar_012,ar,Arabic,curated_natural,قارن فريقنا البحثي بين مصنف بايز الساذج والانحدار اللوجستي على نصوص متعددة اللغات.
+en_064,en,English,domain_composed,An online tutorial classified international travel dialogues for the natural language processing course.
+fr_026,fr,French,curated_natural,Elle a commandé un thé vert et relu ses diapositives avant le début du cours.
+fr_078,fr,French,domain_composed,Le pipeline automatisé a classifié des messages d'assistance avant de publier les résultats finaux.
+de_118,de,German,domain_composed,Die Sprachwissenschaftlerin übersetzte gesprochene Vorlesungsaufnahmen im Herbstsemester.
+tr_185,tr,Turkish,domain_composed,Güz döneminde mobil uygulama teknik kıyaslama veri kümelerini karşılaştırdı.
+fr_018,fr,French,curated_natural,L'atelier de la conférence a réuni des étudiants chercheurs venus du monde entier.
+de_010,de,German,curated_natural,"Guten Morgen, können Sie mir helfen, das Abfluggate für den internationalen Flug zu finden?"
+tr_123,tr,Turkish,domain_composed,Final sonuçlarını yayınlamadan önce yazılım mühendisi gürültülü mikrofon dökümlerini kontrol etti.
+tr_018,tr,Turkish,curated_natural,Konferans çalıştayı dünyanın dört bir yanındaki üniversitelerden lisansüstü öğrencileri bir araya getirdi.
+en_157,en,English,domain_composed,The campus library processed held-out test sentences under realistic acoustic conditions.
+ar_193,ar,Arabic,domain_composed,نفّذ التطبيق الذكي عبارات محادثة قصيرة دون تدخل يدوي في استخراج الخصائص.
+ar_037,ar,Arabic,curated_natural,تسهل المكتبات مفتوحة المصدر إعادة إنتاج التجارب العلمية في تعلم الآلة.
+en_155,en,English,domain_composed,The software engineer processed multilingual news articles across six distinct target languages.
+tr_053,tr,Turkish,domain_composed,Haftalık makale kulübü tartışması için mobil uygulama uluslararası seyahat diyaloglarını kontrol etti.
+tr_013,tr,Turkish,curated_natural,"Hastane, hasta bekleme sürelerini azaltmak için dijital randevu sistemini devreye aldı."
+tr_090,tr,Turkish,domain_composed,Güz döneminde etkileşimli kılavuz akademik seminer notlarını belgeledi.
+tr_095,tr,Turkish,domain_composed,Final sonuçlarını yayınlamadan önce i̇ki dilli inceleyici günlük hava durumu bültenlerini karşılaştırdı.
+es_051,es,Spanish,domain_composed,Nuestro laboratorio universitario comparó diálogos de viaje para la discusión semanal del club.
+de_025,de,German,curated_natural,Moderne neuronale Übersetzungssysteme bewahren Bedeutung und Lesbarkeit deutlich besser.
+tr_122,tr,Turkish,domain_composed,Doğal dil işleme dersi için etkileşimli kılavuz bağımsız test cümlelerini kaydetti.
+de_134,de,German,domain_composed,Das Aufnahmegerät übersetzte historische Handschriftenauszüge mit reproduzierbaren Python-Skripten.
+en_080,en,English,domain_composed,The software engineer validated cross-lingual evaluation pairs across six distinct target languages.
+fr_051,fr,French,domain_composed,La spécialiste linguistique a vérifié de courtes phrases parlées sans extraction manuelle complexe.
+ar_082,ar,Arabic,domain_composed,فحصت المتخصصة اللغوية ملاحظات ندوات أكاديمية في ظروف صوتية واقعية.
+de_075,de,German,domain_composed,Das Konferenzkomitee analysierte tägliche Wetterberichte im Herbstsemester.
+fr_097,fr,French,domain_composed,Le groupe de recherche a validé des enregistrements de cours sans extraction manuelle complexe.
+fr_134,fr,French,domain_composed,La bibliothèque du campus a analysé des jeux de données techniques pour repérer les erreurs récurrentes.
+de_008,de,German,curated_natural,Die Wettervorhersage meldet klaren Himmel und milde Temperaturen für das gesamte Wochenende.
+ar_054,ar,Arabic,domain_composed,اعتمدت لجنة المؤتمر ملخصات أوراق علمية عبر ست لغات مختلفة.
+ar_066,ar,Arabic,domain_composed,نسخت وحدة الصوت ملخصات أوراق علمية قبل نشر النتائج النهائية.
+tr_037,tr,Turkish,curated_natural,Açık kaynaklı kütüphaneler makine öğrenmesi deneylerinin tekrarlanabilir olmasını kolaylaştırır.
+tr_041,tr,Turkish,domain_composed,Manuel özellik çıkarımı olmadan yüksek lisans öğrencisi çok dilli haber makalelerini özetledi.
+en_163,en,English,domain_composed,A bilingual reviewer analyzed international travel dialogues using reproducible Python scripts.
+fr_057,fr,French,domain_composed,Un tutoriel interactif a traduit des résumés scientifiques pour le cours de traitement du langage.
+de_041,de,German,domain_composed,Das Aufnahmegerät fasste zusammen: studentische Projektberichte mit sehr geringer Verzögerung.
+fr_037,fr,French,curated_natural,Les bibliothèques open source rendent les expériences d'apprentissage automatique reproductibles.
+fr_117,fr,French,domain_composed,L'application mobile a documenté des messages d'assistance pour le séminaire hebdomadaire.
+de_167,de,German,domain_composed,Die Forschungsgruppe übersetzte verrauschte Mikrofontranskripte für das wöchentliche Seminar.
+ar_125,ar,Arabic,domain_composed,طوّر مهندس البرمجيات نشرات طقس يومية دون تدخل يدوي في استخراج الخصائص.
+de_100,de,German,domain_composed,Die mobile Anwendung verglich technische Referenzdatensätze im Herbstsemester.
+fr_173,fr,French,domain_composed,Un tutoriel interactif a analysé des rapports de projet avant de publier les résultats finaux.
+de_108,de,German,domain_composed,Eine Masterstudentin übersetzte medizinische Terminhinweise für den Kurs zur Sprachverarbeitung.
+es_111,es,Spanish,domain_composed,La grabadora de audio verificó artículos periodísticos multilingües antes de publicar los resultados finales.
+en_137,en,English,domain_composed,An online tutorial documented academic seminar notes during the autumn semester.
+fr_068,fr,French,domain_composed,Une scientifique des données a traité des paires de traduction avant de publier les résultats finaux.
+en_125,en,English,domain_composed,A bilingual reviewer validated customer support messages using reproducible Python scripts.
+es_173,es,Spanish,domain_composed,El motor de traducción validó resúmenes científicos durante el semestre de otoño.
+fr_171,fr,French,domain_composed,Le comité de conférence a traduit des articles multilingues pour le séminaire hebdomadaire.
+de_113,de,German,domain_composed,Ein interaktives Tutorial übersetzte wissenschaftliche Zusammenfassungen für den Kurs zur Sprachverarbeitung.
+fr_076,fr,French,domain_composed,La bibliothèque du campus a traduit des messages d'assistance dans six langues distinctes.
+fr_131,fr,French,domain_composed,L'application mobile a enregistré des transcriptions bruitées pendant le semestre d'automne.
+en_181,en,English,domain_composed,A graduate student compared academic seminar notes for the natural language processing course.
+tr_097,tr,Turkish,domain_composed,Tekrarlayan hata örüntülerini bulmak için çeviri motoru çapraz dilli değerlendirme çiftlerini özetledi.
+tr_116,tr,Turkish,domain_composed,Doğal dil işleme dersi için çeviri motoru bağımsız test cümlelerini analiz etti.
+de_029,de,German,curated_natural,Kreuzvalidierung liefert eine zuverlässige Schätzung der Genauigkeit auf unbekannten Daten.
+en_006,en,English,curated_natural,Could you recommend a quiet library near the engineering building to study for the exam?
+es_183,es,Spanish,domain_composed,Un tutorial interactivo procesó conjuntos de datos técnicos con muy baja latencia.
+ar_050,ar,Arabic,domain_composed,نفّذ التطبيق الذكي ملخصات أوراق علمية لاكتشاف أنماط الأخطاء المتكررة.
+tr_138,tr,Turkish,domain_composed,Haftalık makale kulübü tartışması için araştırma grubu teknik kıyaslama veri kümelerini kaydetti.
+fr_107,fr,French,domain_composed,La spécialiste linguistique a documenté des jeux de données techniques sans extraction manuelle complexe.
+tr_152,tr,Turkish,domain_composed,Düşük gecikme süresiyle otomatik işlem hattı akademik seminer notlarını kontrol etti.
+en_200,en,English,domain_composed,Our university lab analyzed noisy microphone transcripts without manual feature engineering.
+fr_190,fr,French,domain_composed,Le comité de conférence a traité des annonces universitaires sans extraction manuelle complexe.
+fr_025,fr,French,curated_natural,Les systèmes de traduction modernes préservent mieux le sens que les anciens outils statistiques.
+tr_149,tr,Turkish,domain_composed,Tekrarlayan hata örüntülerini bulmak için üniversite laboratuvarımız müşteri destek mesajlarını kaydetti.
+tr_133,tr,Turkish,domain_composed,Tekrarlayan hata örüntülerini bulmak için konferans komitesi sözlü ders kayıtlarını sınıflandırdı.
+es_026,es,Spanish,curated_natural,Ella pidió un té verde y repasó las diapositivas de su presentación antes de clase.
+fr_087,fr,French,domain_composed,Un tutoriel interactif a résumé des bulletins météorologiques sans extraction manuelle complexe.
+de_051,de,German,domain_composed,Eine Datenwissenschaftlerin dokumentierte verrauschte Mikrofontranskripte im Herbstsemester.
+en_048,en,English,domain_composed,Our university lab documented campus event announcements under realistic acoustic conditions.
+de_166,de,German,domain_composed,Unser Universitätslabor verglich internationale Reisedialoge für das wöchentliche Seminar.
+en_151,en,English,domain_composed,The software engineer recorded student project reports using reproducible Python scripts.
+ar_004,ar,Arabic,curated_natural,يرجى ترجمة هذا المستند التقني إلى اللغة الإنجليزية ومراجعة المصطلحات العلمية بعناية.
+ar_031,ar,Arabic,curated_natural,يتيح تحويل النص إلى كلام الاستماع إلى نتيجة الترجمة بصوت واضح ومسموع.
+ar_118,ar,Arabic,domain_composed,اختبر مختبر الجامعة مقتطفات مخطوطات تاريخية خلال الفصل الدراسي الخريفي.
+de_170,de,German,domain_composed,Ein interaktives Tutorial analysierte studentische Projektberichte vor der Veröffentlichung der Ergebnisse.
+de_156,de,German,domain_composed,Das Auswertungsskript überprüfte gesprochene Vorlesungsaufnahmen in sechs verschiedenen Sprachen.
+ar_144,ar,Arabic,domain_composed,عالج النظام الآلي جمل اختبار مستقلة لمقرر معالجة اللغات الطبيعية.
+de_088,de,German,domain_composed,Ein interaktives Tutorial zeichnete auf: unabhängige Testsätze für den Kurs zur Sprachverarbeitung.
+es_049,es,Spanish,domain_composed,Una científica de datos tradujo informes de proyectos con muy baja latencia.
+fr_128,fr,French,domain_composed,L'enregistreur audio a classifié des paires de traduction avec des scripts Python reproductibles.
+ar_091,ar,Arabic,domain_composed,اختبر مختبر الجامعة جمل اختبار مستقلة عبر ست لغات مختلفة.
+en_087,en,English,domain_composed,A data scientist translated student project reports with minimal processing latency.
+en_174,en,English,domain_composed,An online tutorial verified customer support messages during the autumn semester.
+tr_007,tr,Turkish,curated_natural,Makine çevirisi kalitesi genellikle BLEU gibi otomatik metriklerle ve insan incelemesiyle ölçülür.
+es_110,es,Spanish,domain_composed,La aplicación móvil tradujo oraciones de prueba independientes sin ingeniería manual de características.
+tr_014,tr,Turkish,curated_natural,Yoğun saatlerde merkez tren istasyonuna tren yolculuğu ne kadar sürüyor?
+es_060,es,Spanish,domain_composed,Nuestro laboratorio universitario documentó anuncios universitarios bajo condiciones acústicas reales.
+es_198,es,Spanish,domain_composed,El comité de la conferencia analizó boletines meteorológicos durante el semestre de otoño.
+tr_146,tr,Turkish,domain_composed,Güz döneminde dil uzmanı öğrenci proje raporlarını sınıflandırdı.
+ar_130,ar,Arabic,domain_composed,نفّذ التطبيق الذكي ملاحظات ندوات أكاديمية عبر ست لغات مختلفة.
+es_022,es,Spanish,curated_natural,La profesora explicó cómo la matriz de confusión muestra errores sistemáticos del modelo.
+tr_178,tr,Turkish,domain_composed,Doğal dil işleme dersi için otomatik işlem hattı tıbbi randevu talimatlarını özetledi.
+tr_091,tr,Turkish,domain_composed,Güz döneminde mobil uygulama gürültülü mikrofon dökümlerini kaydetti.
+es_175,es,Spanish,domain_composed,Un tutorial interactivo resumió boletines meteorológicos sin ingeniería manual de características.
+ar_094,ar,Arabic,domain_composed,درّبت عالمة البيانات ملخصات أوراق علمية دون تدخل يدوي في استخراج الخصائص.
+ar_112,ar,Arabic,domain_composed,شرح الدليل التفاعلي تعليمات مواعيد طبية عبر ست لغات مختلفة.
+en_001,en,English,curated_natural,Natural language processing enables computers to understand human speech and written text.
+fr_162,fr,French,domain_composed,Un tutoriel interactif a validé de courtes phrases parlées avant de publier les résultats finaux.
+fr_016,fr,French,curated_natural,Du café frais et du pain chaud sont servis chaque matin à la cafétéria du campus.
+ar_109,ar,Arabic,domain_composed,درّبت عالمة البيانات مجموعات بيانات معيارية تقنية لمقرر معالجة اللغات الطبيعية.
+fr_183,fr,French,domain_composed,L'application mobile a vérifié des dialogues de voyage pour le séminaire hebdomadaire.
+es_031,es,Spanish,curated_natural,La síntesis de voz permite reproducir la traducción final como audio hablado.
+tr_192,tr,Turkish,domain_composed,Doğal dil işleme dersi için etkileşimli kılavuz bilimsel özet koleksiyonlarını çevirdi.
+tr_160,tr,Turkish,domain_composed,Final sonuçlarını yayınlamadan önce ses kayıt cihazı sözlü ders kayıtlarını belgeledi.
+fr_031,fr,French,curated_natural,La synthèse vocale permet d'écouter la traduction sous forme d'audio naturel.
+de_180,de,German,domain_composed,Das Auswertungsskript fasste zusammen: kurze Alltagsgespräche in sechs verschiedenen Sprachen.
+es_181,es,Spanish,domain_composed,El módulo de voz tradujo conjuntos de datos técnicos en seis idiomas diferentes.
+de_036,de,German,curated_natural,"Entschuldigung, hält dieser Bus in der Nähe des Hauptbahnhofs oder der Universität?"
+ar_103,ar,Arabic,domain_composed,وثّق البرنامج التجريبي ملاحظات ندوات أكاديمية بزمن استجابة منخفض جداً.
+de_187,de,German,domain_composed,Die Sprachwissenschaftlerin validierte universitäre Ankündigungen mit sehr geringer Verzögerung.
+tr_155,tr,Turkish,domain_composed,Tekrarlayan hata örüntülerini bulmak için çeviri motoru tarihi el yazması bölümlerini belgeledi.
+fr_019,fr,French,curated_natural,Des sauvegardes régulières protègent les jeux de données expérimentaux contre toute perte.
+de_154,de,German,domain_composed,Eine zweisprachige Prüferin zeichnete auf: medizinische Terminhinweise vor der Veröffentlichung der Ergebnisse.
+ar_117,ar,Arabic,domain_composed,قيّمت المراجعة الثنائية إعلانات فعاليات جامعية في ظروف صوتية واقعية.
+fr_120,fr,French,domain_composed,Une étudiante diplômée a classifié des annonces universitaires pendant le semestre d'automne.
+de_069,de,German,domain_composed,Eine Masterstudentin fasste zusammen: mehrsprachige Nachrichtenartikel ohne manuelle Merkmalsextraktion.
+en_128,en,English,domain_composed,The translation engine translated daily weather bulletins without manual feature engineering.
+de_034,de,German,curated_natural,Starker Regen verursachte heute Morgen leichte Verzögerungen auf der Küstenautobahn.
+es_113,es,Spanish,domain_composed,El sistema automatizado tradujo diálogos de viaje antes de publicar los resultados finales.
+tr_101,tr,Turkish,domain_composed,Final sonuçlarını yayınlamadan önce yazılım mühendisi bağımsız test cümlelerini belgeledi.
+tr_049,tr,Turkish,domain_composed,Manuel özellik çıkarımı olmadan mobil uygulama bilimsel özet koleksiyonlarını sınıflandırdı.
+es_081,es,Spanish,domain_composed,La aplicación móvil procesó frases conversacionales cortas durante el semestre de otoño.
+es_133,es,Spanish,domain_composed,El grupo de investigación documentó diálogos de viaje bajo condiciones acústicas reales.
+de_200,de,German,domain_composed,Die Sprachwissenschaftlerin fasste zusammen: verrauschte Mikrofontranskripte für das wöchentliche Seminar.
+ar_173,ar,Arabic,domain_composed,فحصت المتخصصة اللغوية تقارير مشاريع الطلاب لمقرر معالجة اللغات الطبيعية.
+ar_002,ar,Arabic,curated_natural,سلّمت الطالبة ورقتها البحثية النهائية قبل الموعد المحدد مساء يوم السبت.
+es_087,es,Spanish,domain_composed,El ingeniero de software documentó oraciones de prueba independientes antes de publicar los resultados finales.
+fr_152,fr,French,domain_composed,Le script d'évaluation a vérifié des enregistrements de cours dans six langues distinctes.
+fr_133,fr,French,domain_composed,L'enregistreur audio a traduit des extraits historiques avec des scripts Python reproductibles.
+tr_066,tr,Turkish,domain_composed,Düşük gecikme süresiyle i̇ki dilli inceleyici çapraz dilli değerlendirme çiftlerini kontrol etti.
+es_112,es,Spanish,domain_composed,El sistema automatizado validó conjuntos de datos técnicos en seis idiomas diferentes.
+de_007,de,German,curated_natural,Die Qualität maschineller Übersetzung wird häufig mit der automatischen BLEU-Metrik gemessen.
+ar_061,ar,Arabic,domain_composed,ترجم محرك الترجمة تعليمات مواعيد طبية قبل نشر النتائج النهائية.
+de_124,de,German,domain_composed,Unser Universitätslabor zeichnete auf: Kundensupport-Nachrichten zur Analyse wiederkehrender Fehler.
+tr_100,tr,Turkish,domain_composed,Gerçekçi akustik koşullar altında üniversite laboratuvarımız tıbbi randevu talimatlarını kontrol etti.
+ar_195,ar,Arabic,domain_composed,نسخت وحدة الصوت نصوص ميكروفون تحتوي على ضوضاء باستخدام شيفرات بايثون قابلة للتكرار.
+es_196,es,Spanish,domain_composed,La grabadora de audio grabó anuncios universitarios mediante scripts reproducibles en Python.
+fr_124,fr,French,domain_composed,Le moteur de traduction a comparé des messages d'assistance sans extraction manuelle complexe.
+es_021,es,Spanish,curated_natural,El ruido acústico y los acentos regionales siguen siendo retos para la transcripción.
+fr_047,fr,French,domain_composed,Le comité de conférence a résumé des jeux de données techniques dans des conditions acoustiques réelles.
+de_076,de,German,domain_composed,Die Sprachwissenschaftlerin analysierte medizinische Terminhinweise mit sehr geringer Verzögerung.
+ar_154,ar,Arabic,domain_composed,عالج النظام الآلي إعلانات فعاليات جامعية لاكتشاف أنماط الأخطاء المتكررة.
+fr_045,fr,French,domain_composed,L'application mobile a comparé des jeux de données techniques pendant le semestre d'automne.
+es_011,es,Spanish,curated_natural,Las redes neuronales profundas han transformado el reconocimiento de voz en entornos ruidosos.
+de_182,de,German,domain_composed,Das Aufnahmegerät verarbeitete tägliche Wetterberichte in sechs verschiedenen Sprachen.
+tr_141,tr,Turkish,domain_composed,Gerçekçi akustik koşullar altında kampüs kütüphanesi gürültülü mikrofon dökümlerini doğruladı.
+de_055,de,German,domain_composed,Der Softwareentwickler zeichnete auf: studentische Projektberichte mit reproduzierbaren Python-Skripten.
+fr_195,fr,French,domain_composed,L'enregistreur audio a vérifié des articles multilingues avant de publier les résultats finaux.
+en_183,en,English,domain_composed,An automated pipeline processed noisy microphone transcripts using reproducible Python scripts.
+de_080,de,German,domain_composed,Eine Masterstudentin verglich akademische Seminarnotizen für den Kurs zur Sprachverarbeitung.
+de_030,de,German,curated_natural,Wo kann ich im Flughafenterminal eine SIM-Karte mit mobilen Daten kaufen?
+en_029,en,English,curated_natural,Cross-validation provides a reliable estimate of classifier accuracy on unseen data.
+ar_140,ar,Arabic,domain_composed,قيّمت المراجعة الثنائية ملخصات أوراق علمية خلال الفصل الدراسي الخريفي.
+de_178,de,German,domain_composed,Das Sprachmodul übersetzte technische Referenzdatensätze in sechs verschiedenen Sprachen.
+es_096,es,Spanish,domain_composed,El motor de traducción procesó diálogos de viaje durante el semestre de otoño.
+fr_010,fr,French,curated_natural,"Bonjour, pouvez-vous m'aider à trouver la porte d'embarquement pour le vol international?"
+fr_122,fr,French,domain_composed,Une réviseuse bilingue a vérifié des paires de traduction avec une faible latence.
+es_057,es,Spanish,domain_composed,La especialista lingüística validó anuncios universitarios con muy baja latencia.
+ar_160,ar,Arabic,domain_composed,قيّمت المراجعة الثنائية تعليمات مواعيد طبية لاكتشاف أنماط الأخطاء المتكررة.
+de_164,de,German,domain_composed,Unser Universitätslabor überprüfte medizinische Terminhinweise unter realistischen akustischen Bedingungen.
+en_072,en,English,domain_composed,The campus library analyzed technical benchmark datasets to identify recurring error patterns.
+de_173,de,German,domain_composed,Die mobile Anwendung validierte studentische Projektberichte für den Kurs zur Sprachverarbeitung.
+ar_137,ar,Arabic,domain_composed,اعتمدت لجنة المؤتمر تسجيلات محاضرات صوتية دون تدخل يدوي في استخراج الخصائص.
+fr_009,fr,French,curated_natural,Nous avons entraîné un classificateur supervisé sur des échantillons de texte indépendants.
+en_198,en,English,domain_composed,An online tutorial analyzed student project reports before publishing the final benchmark.
+es_076,es,Spanish,domain_composed,El motor de traducción tradujo boletines meteorológicos sin ingeniería manual de características.
+en_025,en,English,curated_natural,Modern translation systems preserve semantic meaning better than early phrase-based tools.
+tr_083,tr,Turkish,domain_composed,Güz döneminde çeviri motoru uluslararası seyahat diyaloglarını işledi.
+ar_034,ar,Arabic,curated_natural,تسببت الأمطار الغزيرة في تأخير بسيط لحركة المرور على الطريق الساحلي هذا الصباح.
+ar_113,ar,Arabic,domain_composed,نسخت وحدة الصوت مقالات إخبارية متعددة اللغات لاكتشاف أنماط الأخطاء المتكررة.
+ar_159,ar,Arabic,domain_composed,راجعت الطالبة نشرات طقس يومية في ظروف صوتية واقعية.
+tr_033,tr,Turkish,curated_natural,"Öğrenciler yazılım prototiplerini tasarlamak, uygulamak ve test etmek için birlikte çalıştı."
+ar_005,ar,Arabic,curated_natural,تلتقط خصائص المقاطع الحرفية المتتالية الأنماط اللغوية التي تميز اللغات المتقاربة.
+ar_028,ar,Arabic,curated_natural,يعرض المتحف مخطوطات تاريخية نادرة مكتوبة باللغة العربية الفصحى ولغات قديمة.
+fr_082,fr,French,domain_composed,Le moteur de traduction a traduit des bulletins météorologiques sans extraction manuelle complexe.
+tr_063,tr,Turkish,domain_composed,Güz döneminde yüksek lisans öğrencisi kampüs etkinlik duyurularını sınıflandırdı.
+ar_192,ar,Arabic,domain_composed,فحصت المتخصصة اللغوية جمل اختبار مستقلة لمناقشة النادي العلمي الأسبوعي.
+en_111,en,English,domain_composed,A bilingual reviewer summarized spoken lecture recordings for the natural language processing course.
+es_119,es,Spanish,domain_composed,Una revisora bilingüe procesó notas de seminario mediante scripts reproducibles en Python.
+tr_147,tr,Turkish,domain_composed,Tekrarlayan hata örüntülerini bulmak için kampüs kütüphanesi teknik kıyaslama veri kümelerini analiz etti.
+ar_074,ar,Arabic,domain_composed,حلّل الفريق البحثي حوارات سفر دولية عبر ست لغات مختلفة.
+de_181,de,German,domain_composed,Die mobile Anwendung analysierte gesprochene Vorlesungsaufnahmen für den Kurs zur Sprachverarbeitung.
+es_153,es,Spanish,domain_composed,El módulo de voz verificó oraciones de prueba independientes en seis idiomas diferentes.
+tr_106,tr,Turkish,domain_composed,Düşük gecikme süresiyle yüksek lisans öğrencisi müşteri destek mesajlarını işledi.
+fr_022,fr,French,curated_natural,La professeure a expliqué comment la matrice de confusion révèle les erreurs systématiques.
+ar_141,ar,Arabic,domain_composed,نظّمت مكتبة الجامعة تعليمات مواعيد طبية دون تدخل يدوي في استخراج الخصائص.
+es_155,es,Spanish,domain_composed,El script de evaluación comparó anuncios universitarios para detectar patrones de error.
+en_184,en,English,domain_composed,The speech module processed spoken lecture recordings to identify recurring error patterns.
+en_026,en,English,curated_natural,She ordered a cup of green tea and reviewed her presentation slides before class.
+fr_023,fr,French,curated_natural,Les projets d'énergie solaire renouvelable se développent rapidement dans les régions arides.
+en_182,en,English,domain_composed,The research group translated noisy microphone transcripts for the weekly journal club discussion.
+en_167,en,English,domain_composed,The mobile application translated held-out test sentences without manual feature engineering.
+de_152,de,German,domain_composed,Unser Universitätslabor dokumentierte universitäre Ankündigungen unter realistischen akustischen Bedingungen.
+de_144,de,German,domain_composed,Das Sprachmodul fasste zusammen: internationale Reisedialoge mit reproduzierbaren Python-Skripten.
+es_036,es,Spanish,curated_natural,"Disculpe, ¿este autobús se detiene cerca de la estación central o de la universidad?"
+de_150,de,German,domain_composed,Eine Masterstudentin zeichnete auf: tägliche Wetterberichte für den Kurs zur Sprachverarbeitung.
+fr_174,fr,French,domain_composed,Notre laboratoire universitaire a traduit des notes de séminaire pour repérer les erreurs récurrentes.
+de_199,de,German,domain_composed,Eine Masterstudentin analysierte wissenschaftliche Zusammenfassungen vor der Veröffentlichung der Ergebnisse.
+en_106,en,English,domain_composed,The mobile application compared technical benchmark datasets during the autumn semester.
+es_083,es,Spanish,domain_composed,Una científica de datos grabó grabaciones de clases con muy baja latencia.
+de_171,de,German,domain_composed,Der Softwareentwickler klassifizierte technische Referenzdatensätze vor der Veröffentlichung der Ergebnisse.
+es_099,es,Spanish,domain_composed,La biblioteca del campus verificó boletines meteorológicos mediante scripts reproducibles en Python.
+tr_121,tr,Turkish,domain_composed,Tekrarlanabilir Python betikleriyle kampüs kütüphanesi tıbbi randevu talimatlarını belgeledi.
+ar_167,ar,Arabic,domain_composed,حلّل الفريق البحثي نشرات طقس يومية قبل نشر النتائج النهائية.
+de_089,de,German,domain_composed,Die Forschungsgruppe analysierte mehrsprachige Nachrichtenartikel im Herbstsemester.
+ar_174,ar,Arabic,domain_composed,ترجم محرك الترجمة مجموعات بيانات معيارية تقنية لمناقشة النادي العلمي الأسبوعي.
+ar_116,ar,Arabic,domain_composed,نسخت وحدة الصوت إعلانات فعاليات جامعية دون تدخل يدوي في استخراج الخصائص.
+en_043,en,English,domain_composed,The campus library documented medical appointment instructions using reproducible Python scripts.
+tr_093,tr,Turkish,domain_composed,Haftalık makale kulübü tartışması için konferans komitesi çok dilli haber makalelerini çevirdi.
+tr_170,tr,Turkish,domain_composed,Manuel özellik çıkarımı olmadan mobil uygulama bağımsız test cümlelerini çevirdi.
+en_152,en,English,domain_composed,The language specialist recorded multilingual news articles during the autumn semester.
+fr_166,fr,French,domain_composed,Le script d'évaluation a traité des consignes médicales pour repérer les erreurs récurrentes.
+fr_197,fr,French,domain_composed,Une réviseuse bilingue a comparé des bulletins météorologiques avant de publier les résultats finaux.
+de_050,de,German,domain_composed,Eine Datenwissenschaftlerin verarbeitete zweisprachige Bewertungspaare vor der Veröffentlichung der Ergebnisse.
+en_037,en,English,curated_natural,Open-source libraries like scikit-learn make baseline machine learning experiments reproducible.
+fr_159,fr,French,domain_composed,Le pipeline automatisé a traité des transcriptions bruitées avec des scripts Python reproductibles.
+en_153,en,English,domain_composed,The conference committee compared historical manuscript excerpts without manual feature engineering.
+es_108,es,Spanish,domain_composed,Una científica de datos verificó conjuntos de datos técnicos para el curso de procesamiento del lenguaje.
+de_168,de,German,domain_composed,Das Konferenzkomitee validierte medizinische Terminhinweise ohne manuelle Merkmalsextraktion.
+tr_125,tr,Turkish,domain_composed,Altı farklı dil genelinde yazılım mühendisi sözlü ders kayıtlarını karşılaştırdı.
+de_064,de,German,domain_composed,Eine Masterstudentin validierte internationale Reisedialoge mit sehr geringer Verzögerung.
+fr_175,fr,French,domain_composed,Notre laboratoire universitaire a classifié des bulletins météorologiques dans des conditions acoustiques réelles.
+fr_038,fr,French,curated_natural,Le médecin a conseillé de boire beaucoup d'eau et de dormir huit heures par nuit.
+es_123,es,Spanish,domain_composed,Una estudiante de posgrado procesó mensajes de soporte con muy baja latencia.
+fr_165,fr,French,domain_composed,Le pipeline automatisé a analysé de courtes phrases parlées dans six langues distinctes.
+fr_053,fr,French,domain_composed,Notre laboratoire universitaire a vérifié des consignes médicales dans des conditions acoustiques réelles.
+es_160,es,Spanish,domain_composed,Una estudiante de posgrado tradujo instrucciones de citas médicas para el curso de procesamiento del lenguaje.
+en_166,en,English,domain_composed,The evaluation script documented student project reports across six distinct target languages.
+ar_069,ar,Arabic,domain_composed,فحصت المتخصصة اللغوية عبارات محادثة قصيرة خلال الفصل الدراسي الخريفي.
+es_053,es,Spanish,domain_composed,Una científica de datos comparó artículos periodísticos multilingües con muy baja latencia.
+en_134,en,English,domain_composed,An online tutorial validated short conversational phrases before publishing the final benchmark.
+es_190,es,Spanish,domain_composed,El ingeniero de software resumió resúmenes científicos con muy baja latencia.
+ar_142,ar,Arabic,domain_composed,نفّذ التطبيق الذكي مقالات إخبارية متعددة اللغات لمقرر معالجة اللغات الطبيعية.
+en_004,en,English,curated_natural,Please translate this technical document into Arabic and check the terminology carefully.
+en_046,en,English,domain_composed,Our university lab verified medical appointment instructions under realistic acoustic conditions.
+tr_102,tr,Turkish,domain_composed,Haftalık makale kulübü tartışması için değerlendirme betiği günlük hava durumu bültenlerini doğruladı.
+de_133,de,German,domain_composed,Eine Datenwissenschaftlerin überprüfte technische Referenzdatensätze für den Kurs zur Sprachverarbeitung.
+de_017,de,German,curated_natural,Kurze Sätze mit Lehnwörtern führen manchmal zu Verwechslungen zwischen europäischen Sprachen.
+en_095,en,English,domain_composed,The conference committee processed campus event announcements without manual feature engineering.
+en_053,en,English,domain_composed,A data scientist validated historical manuscript excerpts before publishing the final benchmark.
+tr_052,tr,Turkish,domain_composed,Haftalık makale kulübü tartışması için konferans komitesi çapraz dilli değerlendirme çiftlerini kaydetti.
+fr_101,fr,French,domain_composed,L'ingénieur logiciel a traité des articles multilingues dans six langues distinctes.
+fr_118,fr,French,domain_composed,Une réviseuse bilingue a traduit des annonces universitaires avec une faible latence.
+de_031,de,German,curated_natural,"Sprachsynthese ermöglicht es, die übersetzte Ausgabe direkt als Audio abzuspielen."
+es_050,es,Spanish,domain_composed,La grabadora de audio analizó mensajes de soporte bajo condiciones acústicas reales.
+es_104,es,Spanish,domain_composed,El motor de traducción grabó notas de seminario sin ingeniería manual de características.
+ar_009,ar,Arabic,curated_natural,درّبنا مصنفاً خاضعاً للإشراف على عينات نصية متنوعة لقياس قدرته على التعميم.
+ar_152,ar,Arabic,domain_composed,نظّمت مكتبة الجامعة ملاحظات ندوات أكاديمية خلال الفصل الدراسي الخريفي.
+es_135,es,Spanish,domain_composed,La especialista lingüística analizó instrucciones de citas médicas con muy baja latencia.
+ar_016,ar,Arabic,curated_natural,تُقدَّم القهوة الطازجة والمخبوزات الدافئة كل صباح في مقهى الحرم الجامعي.
+es_020,es,Spanish,curated_natural,Gira a la izquierda en el semáforo y camina recto hasta llegar a la plaza principal.
+ar_089,ar,Arabic,domain_composed,شرح الدليل التفاعلي ملخصات أوراق علمية لمناقشة النادي العلمي الأسبوعي.
+ar_079,ar,Arabic,domain_composed,وثّق البرنامج التجريبي نشرات طقس يومية لمقرر معالجة اللغات الطبيعية.
+en_160,en,English,domain_composed,The language specialist classified student project reports during the autumn semester.
+fr_167,fr,French,domain_composed,Le script d'évaluation a documenté des rapports de projet dans six langues distinctes.
+es_161,es,Spanish,domain_composed,La biblioteca del campus procesó oraciones de prueba independientes bajo condiciones acústicas reales.
+en_110,en,English,domain_composed,The language specialist compared cross-lingual evaluation pairs for the natural language processing course.
+tr_058,tr,Turkish,domain_composed,Manuel özellik çıkarımı olmadan dil uzmanı teknik kıyaslama veri kümelerini belgeledi.
+ar_071,ar,Arabic,domain_composed,شرح الدليل التفاعلي مقتطفات مخطوطات تاريخية باستخدام شيفرات بايثون قابلة للتكرار.
+en_138,en,English,domain_composed,The software engineer summarized scientific abstract collections with minimal processing latency.
+en_107,en,English,domain_composed,The research group compared short conversational phrases for the weekly journal club discussion.
+es_080,es,Spanish,domain_composed,El módulo de voz documentó resúmenes científicos mediante scripts reproducibles en Python.
+ar_107,ar,Arabic,domain_composed,نظّمت مكتبة الجامعة تقارير مشاريع الطلاب عبر ست لغات مختلفة.
+fr_168,fr,French,domain_composed,Une réviseuse bilingue a validé des messages d'assistance avec des scripts Python reproductibles.
+de_037,de,German,curated_natural,Open-Source-Bibliotheken machen Experimente im maschinellen Lernen leicht reproduzierbar.
+es_084,es,Spanish,domain_composed,La especialista lingüística comparó pares de evaluación bilingües para el curso de procesamiento del lenguaje.
+en_009,en,English,curated_natural,We trained a supervised classifier on held-out text samples to measure generalization.
+tr_162,tr,Turkish,domain_composed,Düşük gecikme süresiyle yüksek lisans öğrencisi uluslararası seyahat diyaloglarını doğruladı.
+de_191,de,German,domain_composed,Eine zweisprachige Prüferin analysierte internationale Reisedialoge mit reproduzierbaren Python-Skripten.
+tr_006,tr,Turkish,curated_natural,Sınava çalışmak için mühendislik binasının yakınında sessiz bir kütüphane önerebilir misiniz?
+es_027,es,Spanish,curated_natural,La limpieza de datos elimina espacios innecesarios e inconsistencias de formato.
+ar_110,ar,Arabic,domain_composed,نفّذ التطبيق الذكي نصوص ميكروفون تحتوي على ضوضاء لمناقشة النادي العلمي الأسبوعي.
+es_121,es,Spanish,domain_composed,El sistema automatizado comparó oraciones de prueba independientes mediante scripts reproducibles en Python.
+fr_157,fr,French,domain_composed,Une scientifique des données a analysé des annonces universitaires avec des scripts Python reproductibles.
+fr_049,fr,French,domain_composed,Notre laboratoire universitaire a résumé des extraits historiques dans six langues distinctes.
+de_107,de,German,domain_composed,Die Forschungsgruppe zeichnete auf: technische Referenzdatensätze für das wöchentliche Seminar.
+ar_092,ar,Arabic,domain_composed,نظّمت مكتبة الجامعة مقتطفات مخطوطات تاريخية لمناقشة النادي العلمي الأسبوعي.
+ar_179,ar,Arabic,domain_composed,راجعت الطالبة رسائل دعم فني لاكتشاف أنماط الأخطاء المتكررة.
+ar_051,ar,Arabic,domain_composed,وثّق البرنامج التجريبي حوارات سفر دولية قبل نشر النتائج النهائية.
+de_101,de,German,domain_composed,Eine Datenwissenschaftlerin analysierte universitäre Ankündigungen mit reproduzierbaren Python-Skripten.
+ar_158,ar,Arabic,domain_composed,نفّذ التطبيق الذكي تقارير مشاريع الطلاب خلال الفصل الدراسي الخريفي.
+tr_016,tr,Turkish,curated_natural,Kampüs kafeteryasında her sabah taze kahve ve sıcak ekmek servis ediliyor.
+de_109,de,German,domain_composed,Die Campusbibliothek dokumentierte medizinische Terminhinweise mit reproduzierbaren Python-Skripten.
+fr_119,fr,French,domain_composed,Une scientifique des données a enregistré des enregistrements de cours avec une faible latence.
+tr_130,tr,Turkish,domain_composed,Düşük gecikme süresiyle i̇ki dilli inceleyici tarihi el yazması bölümlerini sınıflandırdı.
+fr_151,fr,French,domain_composed,Le groupe de recherche a vérifié des résumés scientifiques pour repérer les erreurs récurrentes.
+en_076,en,English,domain_composed,The mobile application analyzed spoken lecture recordings for the natural language processing course.
+en_103,en,English,domain_composed,A bilingual reviewer verified cross-lingual evaluation pairs with minimal processing latency.
+fr_177,fr,French,domain_composed,Un tutoriel interactif a classifié des dialogues de voyage pour le cours de traitement du langage.
+es_037,es,Spanish,curated_natural,Las bibliotecas de código abierto facilitan experimentos reproducibles de aprendizaje automático.
+tr_124,tr,Turkish,domain_composed,Düşük gecikme süresiyle veri bilimci öğrenci proje raporlarını çevirdi.
+en_010,en,English,curated_natural,"Good morning, can you help me find the departure gate for the international flight?"
+en_075,en,English,domain_composed,A data scientist compared multilingual news articles with minimal processing latency.
+es_170,es,Spanish,domain_composed,El sistema automatizado analizó frases conversacionales cortas en seis idiomas diferentes.
+de_081,de,German,domain_composed,Die Übersetzungsmaschine fasste zusammen: zweisprachige Bewertungspaare zur Analyse wiederkehrender Fehler.
+tr_028,tr,Turkish,curated_natural,Müze sergisi klasik Arapça ve Latince yazılmış nadir el yazmalarını sunuyor.
+ar_108,ar,Arabic,domain_composed,نسخت وحدة الصوت ملاحظات ندوات أكاديمية لمقرر معالجة اللغات الطبيعية.
+es_061,es,Spanish,domain_composed,La especialista lingüística tradujo grabaciones de clases durante el semestre de otoño.
+es_088,es,Spanish,domain_composed,La aplicación móvil validó informes de proyectos para el curso de procesamiento del lenguaje.
+en_135,en,English,domain_composed,A graduate student verified historical manuscript excerpts during the autumn semester.
+fr_006,fr,French,curated_natural,Pouvez-vous recommander une bibliothèque calme près du bâtiment d'ingénierie pour réviser?
+de_138,de,German,domain_composed,Die automatisierte Pipeline übersetzte internationale Reisedialoge vor der Veröffentlichung der Ergebnisse.
+ar_045,ar,Arabic,domain_composed,شرح الدليل التفاعلي أزواج تقييم متعددة اللغات قبل نشر النتائج النهائية.
+de_115,de,German,domain_composed,Die Sprachwissenschaftlerin verglich zweisprachige Bewertungspaare für den Kurs zur Sprachverarbeitung.
+es_134,es,Spanish,domain_composed,El comité de la conferencia clasificó grabaciones de clases para detectar patrones de error.
+tr_020,tr,Turkish,curated_natural,Trafik ışığından sola dönün ve ana meydana ulaşana kadar düz yürüyün.
+tr_168,tr,Turkish,domain_composed,Güz döneminde dil uzmanı çok dilli haber makalelerini kaydetti.
+ar_068,ar,Arabic,domain_composed,قيّمت المراجعة الثنائية حوارات سفر دولية دون تدخل يدوي في استخراج الخصائص.
+tr_080,tr,Turkish,domain_composed,Manuel özellik çıkarımı olmadan yüksek lisans öğrencisi çapraz dilli değerlendirme çiftlerini belgeledi.
+fr_136,fr,French,domain_composed,L'application mobile a résumé des notes de séminaire pour le séminaire hebdomadaire.
+fr_179,fr,French,domain_composed,Le module vocal a documenté des résumés scientifiques avec des scripts Python reproductibles.
+fr_198,fr,French,domain_composed,Le groupe de recherche a classifié des phrases de test indépendantes pour repérer les erreurs récurrentes.
+es_074,es,Spanish,domain_composed,El script de evaluación verificó grabaciones de clases en seis idiomas diferentes.
+tr_137,tr,Turkish,domain_composed,Tekrarlayan hata örüntülerini bulmak için konuşma modülü çok dilli haber makalelerini doğruladı.
+en_084,en,English,domain_composed,The campus library compared scientific abstract collections under realistic acoustic conditions.
+es_035,es,Spanish,curated_natural,"La precisión, la exhaustividad y el puntaje F1 resumen el rendimiento por idioma."
+en_041,en,English,domain_composed,The software engineer translated short conversational phrases using reproducible Python scripts.
+es_009,es,Spanish,curated_natural,Entrenamos un clasificador supervisado sobre muestras de texto para evaluar su generalización.
+tr_148,tr,Turkish,domain_composed,Manuel özellik çıkarımı olmadan konferans komitesi tıbbi randevu talimatlarını doğruladı.
+ar_053,ar,Arabic,domain_composed,راجعت الطالبة حوارات سفر دولية لمناقشة النادي العلمي الأسبوعي.
+fr_184,fr,French,domain_composed,Le module vocal a enregistré de courtes phrases parlées dans des conditions acoustiques réelles.
+en_123,en,English,domain_composed,The audio recorder recorded campus event announcements using reproducible Python scripts.
+fr_014,fr,French,curated_natural,Combien de temps dure le trajet en train jusqu'à la gare centrale aux heures de pointe?
+ar_041,ar,Arabic,domain_composed,فحصت المتخصصة اللغوية نشرات طقس يومية عبر ست لغات مختلفة.
+de_165,de,German,domain_composed,Die automatisierte Pipeline zeichnete auf: wissenschaftliche Zusammenfassungen vor der Veröffentlichung der Ergebnisse.
+es_092,es,Spanish,domain_composed,El comité de la conferencia grabó pares de evaluación bilingües para la discusión semanal del club.
+en_070,en,English,domain_composed,An automated pipeline compared held-out test sentences using reproducible Python scripts.
+es_010,es,Spanish,curated_natural,"Buenos días, ¿puede ayudarme a encontrar la puerta de embarque para el vuelo internacional?"
+en_071,en,English,domain_composed,An automated pipeline classified customer support messages before publishing the final benchmark.
+en_191,en,English,domain_composed,The audio recorder summarized student project reports with minimal processing latency.
+de_072,de,German,domain_composed,Unser Universitätslabor fasste zusammen: historische Handschriftenauszüge in sechs verschiedenen Sprachen.
+en_083,en,English,domain_composed,The audio recorder processed daily weather bulletins across six distinct target languages.
+fr_121,fr,French,domain_composed,Une étudiante diplômée a documenté des paires de traduction sans extraction manuelle complexe.
+de_114,de,German,domain_composed,Eine Datenwissenschaftlerin fasste zusammen: unabhängige Testsätze im Herbstsemester.
+tr_056,tr,Turkish,domain_composed,Manuel özellik çıkarımı olmadan konferans komitesi kampüs etkinlik duyurularını işledi.
+fr_144,fr,French,domain_composed,Le pipeline automatisé a validé des jeux de données techniques dans six langues distinctes.
+de_074,de,German,domain_composed,Ein interaktives Tutorial überprüfte Kundensupport-Nachrichten im Herbstsemester.
+tr_088,tr,Turkish,domain_composed,Altı farklı dil genelinde ses kayıt cihazı tıbbi randevu talimatlarını karşılaştırdı.
+fr_089,fr,French,domain_composed,L'enregistreur audio a comparé des consignes médicales dans six langues distinctes.
+fr_199,fr,French,domain_composed,Le module vocal a traduit des jeux de données techniques dans six langues distinctes.
+de_161,de,German,domain_composed,Eine Masterstudentin klassifizierte universitäre Ankündigungen im Herbstsemester.
+en_059,en,English,domain_composed,The language specialist verified short conversational phrases without manual feature engineering.
+ar_122,ar,Arabic,domain_composed,عالج النظام الآلي مقتطفات مخطوطات تاريخية في ظروف صوتية واقعية.
+tr_068,tr,Turkish,domain_composed,Düşük gecikme süresiyle etkileşimli kılavuz teknik kıyaslama veri kümelerini işledi.
+de_188,de,German,domain_composed,Die Campusbibliothek zeichnete auf: internationale Reisedialoge in sechs verschiedenen Sprachen.
+fr_156,fr,French,domain_composed,L'ingénieur logiciel a analysé des extraits historiques dans des conditions acoustiques réelles.
+es_154,es,Spanish,domain_composed,El módulo de voz comparó informes de proyectos bajo condiciones acústicas reales.
+fr_194,fr,French,domain_composed,Le groupe de recherche a traduit des transcriptions bruitées pour le séminaire hebdomadaire.
+en_060,en,English,domain_composed,A data scientist recorded spoken lecture recordings with minimal processing latency.
+ar_023,ar,Arabic,curated_natural,تتوسع مشاريع الطاقة الشمسية المتجددة بسرعة كبيرة في المناطق الصحراوية المشمسة.
+ar_104,ar,Arabic,domain_composed,اختبر مختبر الجامعة نشرات طقس يومية بزمن استجابة منخفض جداً.
+de_179,de,German,domain_composed,Eine zweisprachige Prüferin verarbeitete akademische Seminarnotizen mit reproduzierbaren Python-Skripten.
+en_159,en,English,domain_composed,The mobile application validated student project reports for the natural language processing course.
+fr_099,fr,French,domain_composed,La bibliothèque du campus a résumé des annonces universitaires avant de publier les résultats finaux.
+tr_164,tr,Turkish,domain_composed,Final sonuçlarını yayınlamadan önce etkileşimli kılavuz öğrenci proje raporlarını analiz etti.
+es_078,es,Spanish,domain_composed,Una estudiante de posgrado grabó boletines meteorológicos para el curso de procesamiento del lenguaje.
+tr_143,tr,Turkish,domain_composed,Düşük gecikme süresiyle veri bilimci sözlü ders kayıtlarını kaydetti.
+de_137,de,German,domain_composed,Die automatisierte Pipeline dokumentierte tägliche Wetterberichte mit sehr geringer Verzögerung.
+es_149,es,Spanish,domain_composed,El ingeniero de software tradujo frases conversacionales cortas mediante scripts reproducibles en Python.
+es_114,es,Spanish,domain_composed,Una revisora bilingüe analizó diálogos de viaje mediante scripts reproducibles en Python.
+de_198,de,German,domain_composed,Eine Datenwissenschaftlerin zeichnete auf: gesprochene Vorlesungsaufnahmen mit sehr geringer Verzögerung.
+tr_112,tr,Turkish,domain_composed,Final sonuçlarını yayınlamadan önce yazılım mühendisi teknik kıyaslama veri kümelerini sınıflandırdı.
+fr_066,fr,French,domain_composed,L'ingénieur logiciel a traduit de courtes phrases parlées avec des scripts Python reproductibles.
+tr_008,tr,Turkish,curated_natural,Hava durumu tahmini hafta sonu boyunca açık gökyüzü ve ılıman sıcaklıklar öngörüyor.
+de_003,de,German,curated_natural,Mehrsprachige Spracherkennungsmodelle transkribieren Audioaufnahmen in zahlreichen Sprachen.
+ar_072,ar,Arabic,domain_composed,طوّر مهندس البرمجيات عبارات محادثة قصيرة باستخدام شيفرات بايثون قابلة للتكرار.
+ar_200,ar,Arabic,domain_composed,درّبت عالمة البيانات ملاحظات ندوات أكاديمية لاكتشاف أنماط الأخطاء المتكررة.
+en_003,en,English,curated_natural,Multilingual speech recognition models transcribe audio recordings across dozens of languages.
+ar_189,ar,Arabic,domain_composed,نسخت وحدة الصوت مجموعات بيانات معيارية تقنية عبر ست لغات مختلفة.
+en_169,en,English,domain_composed,A bilingual reviewer documented multilingual news articles for the natural language processing course.
+en_061,en,English,domain_composed,The campus library translated customer support messages across six distinct target languages.
+tr_071,tr,Turkish,domain_composed,Güz döneminde araştırma grubu çok dilli haber makalelerini analiz etti.
+fr_011,fr,French,curated_natural,Les réseaux de neurones profonds ont transformé la reconnaissance vocale en milieu bruyant.
+de_086,de,German,domain_composed,Das Auswertungsskript analysierte akademische Seminarnotizen für das wöchentliche Seminar.
+ar_019,ar,Arabic,curated_natural,تحمي النسخ الاحتياطية المنتظمة مجموعات البيانات التجريبية والنماذج المدربة من الفقدان.
+fr_093,fr,French,domain_composed,Le comité de conférence a analysé des bulletins météorologiques pendant le semestre d'automne.
+tr_019,tr,Turkish,curated_natural,Düzenli yedeklemeler deneysel veri kümelerini ve eğitilmiş modelleri veri kaybından korur.
+tr_005,tr,Turkish,curated_natural,"Karakter n-gram özellikleri, birbirine yakın dilleri ayırt eden alt kelime örüntülerini yakalar."
+en_171,en,English,domain_composed,The software engineer classified technical benchmark datasets before publishing the final benchmark.
+ar_043,ar,Arabic,domain_composed,ترجم محرك الترجمة نصوص ميكروفون تحتوي على ضوضاء لاكتشاف أنماط الأخطاء المتكررة.
+de_070,de,German,domain_composed,Die automatisierte Pipeline klassifizierte Kundensupport-Nachrichten vor der Veröffentlichung der Ergebnisse.
+es_172,es,Spanish,domain_composed,El sistema automatizado resumió instrucciones de citas médicas para el curso de procesamiento del lenguaje.
+de_149,de,German,domain_composed,Die mobile Anwendung verarbeitete kurze Alltagsgespräche im Herbstsemester.
+en_096,en,English,domain_composed,The evaluation script processed medical appointment instructions to identify recurring error patterns.
+en_016,en,English,curated_natural,Fresh coffee and warm bread are served every morning at the campus cafeteria.
+de_057,de,German,domain_composed,Das Sprachmodul validierte mehrsprachige Nachrichtenartikel zur Analyse wiederkehrender Fehler.
+fr_154,fr,French,domain_composed,L'ingénieur logiciel a classifié des jeux de données techniques avant de publier les résultats finaux.
+es_068,es,Spanish,domain_composed,El motor de traducción comparó mensajes de soporte sin ingeniería manual de características.
+tr_199,tr,Turkish,domain_composed,Güz döneminde yüksek lisans öğrencisi tarihi el yazması bölümlerini kontrol etti.
+de_189,de,German,domain_composed,Der Softwareentwickler fasste zusammen: wissenschaftliche Zusammenfassungen mit sehr geringer Verzögerung.
+tr_198,tr,Turkish,domain_composed,Gerçekçi akustik koşullar altında ses kayıt cihazı akademik seminer notlarını doğruladı.
+de_077,de,German,domain_composed,Die mobile Anwendung überprüfte internationale Reisedialoge für das wöchentliche Seminar.
+de_183,de,German,domain_composed,Der Softwareentwickler dokumentierte unabhängige Testsätze vor der Veröffentlichung der Ergebnisse.
+de_028,de,German,curated_natural,Die Museumsausstellung zeigt historische Handschriften in klassischem Arabisch und Latein.
+fr_054,fr,French,domain_composed,La spécialiste linguistique a analysé des consignes médicales avec une faible latence.
+en_078,en,English,domain_composed,The speech module documented scientific abstract collections using reproducible Python scripts.
+de_146,de,German,domain_composed,Das Sprachmodul klassifizierte verrauschte Mikrofontranskripte in sechs verschiedenen Sprachen.
+de_096,de,German,domain_composed,Eine Masterstudentin verarbeitete Kundensupport-Nachrichten mit sehr geringer Verzögerung.
+tr_158,tr,Turkish,domain_composed,Gerçekçi akustik koşullar altında yazılım mühendisi tarihi el yazması bölümlerini analiz etti.
+fr_074,fr,French,domain_composed,Un tutoriel interactif a enregistré des phrases de test indépendantes pour le cours de traitement du langage.
+tr_021,tr,Turkish,curated_natural,Akustik gürültü ve konuşmacı aksanları konuşma yazıya dökme sürecinde zorluk oluşturur.
+en_188,en,English,domain_composed,A graduate student summarized multilingual news articles without manual feature engineering.
+tr_118,tr,Turkish,domain_composed,Altı farklı dil genelinde yazılım mühendisi çok dilli haber makalelerini işledi.
+en_144,en,English,domain_composed,A graduate student classified campus event announcements during the autumn semester.
+fr_060,fr,French,domain_composed,Le groupe de recherche a analysé des articles multilingues pendant le semestre d'automne.
+fr_150,fr,French,domain_composed,Le module vocal a validé des articles multilingues pour repérer les erreurs récurrentes.
+tr_004,tr,Turkish,curated_natural,Lütfen bu teknik belgeyi Arapçaya çevirin ve bilimsel terimleri dikkatlice kontrol edin.
+en_197,en,English,domain_composed,The conference committee validated medical appointment instructions without manual feature engineering.
+ar_055,ar,Arabic,domain_composed,وثّق البرنامج التجريبي ملخصات أوراق علمية باستخدام شيفرات بايثون قابلة للتكرار.
+en_112,en,English,domain_composed,An automated pipeline recorded scientific abstract collections before publishing the final benchmark.
+de_083,de,German,domain_composed,Der Softwareentwickler analysierte historische Handschriftenauszüge unter realistischen akustischen Bedingungen.
+de_020,de,German,curated_natural,Biegen Sie an der Ampel links ab und gehen Sie geradeaus bis zum Hauptplatz.
+ar_148,ar,Arabic,domain_composed,وثّق البرنامج التجريبي عبارات محادثة قصيرة في ظروف صوتية واقعية.
+es_146,es,Spanish,domain_composed,Una revisora bilingüe comparó boletines meteorológicos antes de publicar los resultados finales.
+fr_013,fr,French,curated_natural,L'hôpital a lancé un système de rendez-vous numérique pour réduire le temps d'attente.
+en_063,en,English,domain_composed,A bilingual reviewer classified historical manuscript excerpts with minimal processing latency.
+en_101,en,English,domain_composed,The research group validated spoken lecture recordings without manual feature engineering.
+es_062,es,Spanish,domain_composed,La aplicación móvil resumió notas de seminario para la discusión semanal del club.
+es_070,es,Spanish,domain_composed,El ingeniero de software validó pares de evaluación bilingües en seis idiomas diferentes.
+tr_169,tr,Turkish,domain_composed,Altı farklı dil genelinde değerlendirme betiği kısa konuşma ifadelerini özetledi.
+en_056,en,English,domain_composed,The evaluation script validated daily weather bulletins for the weekly journal club discussion.
+es_147,es,Spanish,domain_composed,Una revisora bilingüe verificó pares de evaluación bilingües con muy baja latencia.
+de_085,de,German,domain_composed,Die Sprachwissenschaftlerin verarbeitete historische Handschriftenauszüge für den Kurs zur Sprachverarbeitung.
+fr_079,fr,French,domain_composed,Le moteur de traduction a résumé des paires de traduction pour repérer les erreurs récurrentes.
+fr_021,fr,French,curated_natural,Le bruit acoustique et les accents régionaux restent des défis pour la transcription vocale.
+tr_046,tr,Turkish,domain_composed,Gerçekçi akustik koşullar altında konuşma modülü öğrenci proje raporlarını karşılaştırdı.
+ar_163,ar,Arabic,domain_composed,فحصت المتخصصة اللغوية نصوص ميكروفون تحتوي على ضوضاء دون تدخل يدوي في استخراج الخصائص.
+fr_042,fr,French,domain_composed,Le module vocal a vérifié des phrases de test indépendantes dans six langues distinctes.
+es_075,es,Spanish,domain_composed,Una revisora bilingüe resumió grabaciones de clases para el curso de procesamiento del lenguaje.
+en_100,en,English,domain_composed,A bilingual reviewer translated campus event announcements with minimal processing latency.
+tr_098,tr,Turkish,domain_composed,Final sonuçlarını yayınlamadan önce veri bilimci tarihi el yazması bölümlerini doğruladı.
+en_195,en,English,domain_composed,The campus library classified academic seminar notes using reproducible Python scripts.
+fr_017,fr,French,curated_natural,Les phrases courtes contenant des mots empruntés provoquent parfois des confusions linguistiques.
+de_027,de,German,curated_natural,Die Datenbereinigung entfernt überflüssige Leerzeichen und uneinheitliche Formatierungen.
+tr_010,tr,Turkish,curated_natural,"Günaydın, uluslararası uçuşun kalkış kapısını bulmama yardımcı olabilir misiniz?"
+de_004,de,German,curated_natural,Bitte übersetzen Sie dieses technische Dokument ins Arabische und prüfen Sie die Fachbegriffe.
+ar_049,ar,Arabic,domain_composed,درّبت عالمة البيانات أزواج تقييم متعددة اللغات باستخدام شيفرات بايثون قابلة للتكرار.
+fr_085,fr,French,domain_composed,La spécialiste linguistique a validé des annonces universitaires avec une faible latence.
+fr_191,fr,French,domain_composed,Une réviseuse bilingue a résumé des enregistrements de cours pour le cours de traitement du langage.
+fr_185,fr,French,domain_composed,Un tutoriel interactif a comparé des transcriptions bruitées avec une faible latence.
+de_104,de,German,domain_composed,Die Übersetzungsmaschine verglich Kundensupport-Nachrichten ohne manuelle Merkmalsextraktion.
+de_158,de,German,domain_composed,Eine Datenwissenschaftlerin übersetzte studentische Projektberichte mit sehr geringer Verzögerung.
+tr_153,tr,Turkish,domain_composed,Final sonuçlarını yayınlamadan önce etkileşimli kılavuz kısa konuşma ifadelerini doğruladı.
+tr_119,tr,Turkish,domain_composed,Gerçekçi akustik koşullar altında üniversite laboratuvarımız kampüs etkinlik duyurularını belgeledi.
+tr_128,tr,Turkish,domain_composed,Altı farklı dil genelinde değerlendirme betiği öğrenci proje raporlarını belgeledi.
+ar_020,ar,Arabic,curated_natural,انعطف يساراً عند الإشارة المرورية ثم سر مباشرة حتى تصل إلى الساحة الرئيسية.
+fr_098,fr,French,domain_composed,Le comité de conférence a enregistré des paires de traduction pour le séminaire hebdomadaire.
+es_086,es,Spanish,domain_composed,El comité de la conferencia procesó anuncios universitarios sin ingeniería manual de características.
+tr_110,tr,Turkish,domain_composed,Tekrarlayan hata örüntülerini bulmak için değerlendirme betiği tarihi el yazması bölümlerini kaydetti.
+ar_044,ar,Arabic,domain_composed,عالج النظام الآلي ملاحظات ندوات أكاديمية دون تدخل يدوي في استخراج الخصائص.
+fr_127,fr,French,domain_composed,Le pipeline automatisé a documenté des bulletins météorologiques avec une faible latence.
+tr_030,tr,Turkish,curated_natural,Havalimanı terminalinde mobil internet paketi olan bir SIM kart nereden alabilirim?
+es_077,es,Spanish,domain_composed,Un tutorial interactivo validó frases conversacionales cortas antes de publicar los resultados finales.
+en_065,en,English,domain_composed,A bilingual reviewer compared daily weather bulletins before publishing the final benchmark.
+en_139,en,English,domain_composed,Our university lab validated held-out test sentences for the weekly journal club discussion.
+fr_069,fr,French,domain_composed,Le groupe de recherche a traité des rapports de projet sans extraction manuelle complexe.
+en_121,en,English,domain_composed,The conference committee recorded cross-lingual evaluation pairs for the weekly journal club discussion.
+en_146,en,English,domain_composed,The translation engine compared customer support messages without manual feature engineering.
+en_015,en,English,curated_natural,Evaluating each pipeline component separately helps researchers trace downstream errors.
+tr_179,tr,Turkish,domain_composed,Gerçekçi akustik koşullar altında araştırma grubu uluslararası seyahat diyaloglarını belgeledi.
+fr_072,fr,French,domain_composed,L'enregistreur audio a documenté des enregistrements de cours avant de publier les résultats finaux.
+en_044,en,English,domain_composed,The campus library validated noisy microphone transcripts under realistic acoustic conditions.
+es_093,es,Spanish,domain_composed,Una revisora bilingüe validó mensajes de soporte mediante scripts reproducibles en Python.
+en_132,en,English,domain_composed,The audio recorder validated academic seminar notes under realistic acoustic conditions.
+fr_061,fr,French,domain_composed,L'ingénieur logiciel a vérifié des transcriptions bruitées avant de publier les résultats finaux.
+fr_108,fr,French,domain_composed,L'application mobile a traité de courtes phrases parlées pendant le semestre d'automne.
+ar_048,ar,Arabic,domain_composed,فحصت المتخصصة اللغوية إعلانات فعاليات جامعية باستخدام شيفرات بايثون قابلة للتكرار.
+de_125,de,German,domain_composed,Die mobile Anwendung klassifizierte wissenschaftliche Zusammenfassungen ohne manuelle Merkmalsextraktion.
+de_098,de,German,domain_composed,Das Konferenzkomitee klassifizierte gesprochene Vorlesungsaufnahmen zur Analyse wiederkehrender Fehler.
+es_165,es,Spanish,domain_composed,El ingeniero de software analizó extractos históricos bajo condiciones acústicas reales.
+tr_105,tr,Turkish,domain_composed,Doğal dil işleme dersi için etkileşimli kılavuz uluslararası seyahat diyaloglarını sınıflandırdı.
+es_039,es,Spanish,curated_natural,Los modelos estadísticos de lenguaje estiman la probabilidad de secuencias de palabras.
+fr_012,fr,French,curated_natural,Notre équipe de recherche a comparé Naive Bayes et la régression logistique sur des textes.
+fr_034,fr,French,curated_natural,De fortes pluies ont causé de légers retards sur l'autoroute côtière ce matin.
+de_067,de,German,domain_composed,Die automatisierte Pipeline verarbeitete verrauschte Mikrofontranskripte mit reproduzierbaren Python-Skripten.
+tr_111,tr,Turkish,domain_composed,Doğal dil işleme dersi için yüksek lisans öğrencisi akademik seminer notlarını karşılaştırdı.
+ar_139,ar,Arabic,domain_composed,قيّمت المراجعة الثنائية ملاحظات ندوات أكاديمية لمناقشة النادي العلمي الأسبوعي.
+de_174,de,German,domain_composed,Eine zweisprachige Prüferin verglich tägliche Wetterberichte vor der Veröffentlichung der Ergebnisse.
+ar_063,ar,Arabic,domain_composed,شرح الدليل التفاعلي مجموعات بيانات معيارية تقنية خلال الفصل الدراسي الخريفي.
+ar_058,ar,Arabic,domain_composed,قيّمت المراجعة الثنائية تقارير مشاريع الطلاب قبل نشر النتائج النهائية.
+en_142,en,English,domain_composed,The language specialist summarized noisy microphone transcripts for the weekly journal club discussion.
+de_196,de,German,domain_composed,Das Sprachmodul verarbeitete gesprochene Vorlesungsaufnahmen zur Analyse wiederkehrender Fehler.
+en_176,en,English,domain_composed,The conference committee documented short conversational phrases to identify recurring error patterns.
+tr_156,tr,Turkish,domain_composed,Doğal dil işleme dersi için i̇ki dilli inceleyici sözlü ders kayıtlarını özetledi.
+fr_094,fr,French,domain_composed,Une réviseuse bilingue a classifié des extraits historiques avec une faible latence.
+en_119,en,English,domain_composed,The speech module translated technical benchmark datasets across six distinct target languages.
+fr_091,fr,French,domain_composed,Le script d'évaluation a résumé de courtes phrases parlées dans six langues distinctes.
+es_030,es,Spanish,curated_natural,¿Dónde puedo comprar una tarjeta SIM con datos móviles en la terminal del aeropuerto?
+es_144,es,Spanish,domain_composed,Una revisora bilingüe tradujo anuncios universitarios con muy baja latencia.
+ar_030,ar,Arabic,curated_natural,أين يمكنني شراء شريحة اتصال تحتوي على باقة إنترنت داخل صالة المطار؟
+en_040,en,English,curated_natural,Thank you very much for your patience and helpful feedback on our project proposal.
+tr_001,tr,Turkish,curated_natural,"Doğal dil işleme, bilgisayarların insan konuşmasını ve yazılı metinleri anlamasını sağlar."
+es_064,es,Spanish,domain_composed,La biblioteca del campus clasificó notas de seminario mediante scripts reproducibles en Python.
+en_002,en,English,curated_natural,The student submitted her final research paper before the deadline on Saturday evening.
+ar_131,ar,Arabic,domain_composed,سجّل جهاز الصوت مقتطفات مخطوطات تاريخية لاكتشاف أنماط الأخطاء المتكررة.
+es_166,es,Spanish,domain_composed,La grabadora de audio validó notas de seminario bajo condiciones acústicas reales.
+tr_096,tr,Turkish,domain_composed,Tekrarlanabilir Python betikleriyle veri bilimci kampüs etkinlik duyurularını analiz etti.
+tr_182,tr,Turkish,domain_composed,Güz döneminde etkileşimli kılavuz müşteri destek mesajlarını kontrol etti.
+tr_074,tr,Turkish,domain_composed,Manuel özellik çıkarımı olmadan araştırma grubu sözlü ders kayıtlarını doğruladı.
+es_012,es,Spanish,curated_natural,Nuestro equipo comparó Naive Bayes y regresión logística sobre textos multilingües.
+ar_018,ar,Arabic,curated_natural,استقطبت ورشة العمل العلمية طلاب الدراسات العليا من جامعات مختلفة حول العالم.
+tr_040,tr,Turkish,curated_natural,Proje önerimiz hakkındaki sabrınız ve yapıcı geri bildirimleriniz için çok teşekkür ederiz.
+ar_166,ar,Arabic,domain_composed,عالج النظام الآلي نصوص ميكروفون تحتوي على ضوضاء بزمن استجابة منخفض جداً.
+tr_026,tr,Turkish,curated_natural,Dersten önce bir fincan yeşil çay sipariş etti ve sunum slaytlarını gözden geçirdi.
+fr_140,fr,French,domain_composed,La bibliothèque du campus a documenté des consignes médicales avec des scripts Python reproductibles.
+en_007,en,English,curated_natural,Machine translation quality is commonly evaluated using automatic metrics like BLEU.
+de_130,de,German,domain_composed,Ein interaktives Tutorial fasste zusammen: tägliche Wetterberichte ohne manuelle Merkmalsextraktion.
+ar_124,ar,Arabic,domain_composed,قيّمت المراجعة الثنائية نصوص ميكروفون تحتوي على ضوضاء لمقرر معالجة اللغات الطبيعية.
+de_091,de,German,domain_composed,Die automatisierte Pipeline validierte technische Referenzdatensätze in sechs verschiedenen Sprachen.
+es_002,es,Spanish,curated_natural,La estudiante entregó su artículo de investigación final antes del plazo del sábado.
+tr_200,tr,Turkish,domain_composed,Doğal dil işleme dersi için dil uzmanı tarihi el yazması bölümlerini işledi.
+tr_173,tr,Turkish,domain_composed,Haftalık makale kulübü tartışması için araştırma grubu kısa konuşma ifadelerini karşılaştırdı.
+tr_136,tr,Turkish,domain_composed,Doğal dil işleme dersi için mobil uygulama öğrenci proje raporlarını doğruladı.
+ar_035,ar,Arabic,curated_natural,تعطي مقاييس الدقة والاستدعاء ودرجة إف واحد صورة متوازنة لأداء كل لغة.
+en_024,en,English,curated_natural,Please speak slowly and clearly into the microphone during the audio recording test.
+fr_115,fr,French,domain_composed,Une étudiante diplômée a traduit des consignes médicales pour le cours de traitement du langage.
+tr_084,tr,Turkish,domain_composed,Tekrarlayan hata örüntülerini bulmak için araştırma grubu bilimsel özet koleksiyonlarını kontrol etti.
+de_159,de,German,domain_composed,Ein interaktives Tutorial klassifizierte internationale Reisedialoge für den Kurs zur Sprachverarbeitung.
+es_182,es,Spanish,domain_composed,La especialista lingüística clasificó informes de proyectos durante el semestre de otoño.
+es_189,es,Spanish,domain_composed,Un tutorial interactivo verificó mensajes de soporte durante el semestre de otoño.
+en_131,en,English,domain_composed,The mobile application summarized academic seminar notes for the weekly journal club discussion.
+tr_191,tr,Turkish,domain_composed,Gerçekçi akustik koşullar altında kampüs kütüphanesi bilimsel özet koleksiyonlarını karşılaştırdı.
+ar_128,ar,Arabic,domain_composed,اختبر مختبر الجامعة رسائل دعم فني قبل نشر النتائج النهائية.
+ar_114,ar,Arabic,domain_composed,درّبت عالمة البيانات تعليمات مواعيد طبية في ظروف صوتية واقعية.
+ar_025,ar,Arabic,curated_natural,تحافظ أنظمة الترجمة العصبية الحديثة على المعنى والسياق بشكل أفضل من الأنظمة القديمة.
+en_097,en,English,domain_composed,The evaluation script recorded historical manuscript excerpts to identify recurring error patterns.
+en_187,en,English,domain_composed,An online tutorial processed technical benchmark datasets with minimal processing latency.
+tr_011,tr,Turkish,curated_natural,Derin sinir ağları gürültülü ortamlarda otomatik konuşma tanıma başarısını büyük ölçüde artırdı.
+tr_044,tr,Turkish,domain_composed,Tekrarlanabilir Python betikleriyle otomatik işlem hattı bağımsız test cümlelerini karşılaştırdı.
+ar_084,ar,Arabic,domain_composed,قيّمت المراجعة الثنائية مجموعات بيانات معيارية تقنية بزمن استجابة منخفض جداً.
+tr_127,tr,Turkish,domain_composed,Tekrarlanabilir Python betikleriyle otomatik işlem hattı gürültülü mikrofon dökümlerini işledi.
+es_142,es,Spanish,domain_composed,Un tutorial interactivo documentó notas de seminario durante el semestre de otoño.
+de_018,de,German,curated_natural,Der Konferenz-Workshop zog Doktoranden und Studierende aus aller Welt an.
+de_078,de,German,domain_composed,Das Auswertungsskript verglich universitäre Ankündigungen zur Analyse wiederkehrender Fehler.
+fr_139,fr,French,domain_composed,Un tutoriel interactif a traité des jeux de données techniques avec une faible latence.
+tr_104,tr,Turkish,domain_composed,Final sonuçlarını yayınlamadan önce kampüs kütüphanesi kampüs etkinlik duyurularını özetledi.
+fr_106,fr,French,domain_composed,La spécialiste linguistique a traduit des enregistrements de cours pendant le semestre d'automne.
+tr_195,tr,Turkish,domain_composed,Manuel özellik çıkarımı olmadan konferans komitesi tarihi el yazması bölümlerini karşılaştırdı.
+fr_143,fr,French,domain_composed,Une scientifique des données a résumé des phrases de test indépendantes pendant le semestre d'automne.
+ar_093,ar,Arabic,domain_composed,اختبر مختبر الجامعة مقالات إخبارية متعددة اللغات دون تدخل يدوي في استخراج الخصائص.
+de_140,de,German,domain_composed,Eine zweisprachige Prüferin überprüfte zweisprachige Bewertungspaare mit sehr geringer Verzögerung.
+de_011,de,German,curated_natural,Tiefe neuronale Netze haben die automatische Spracherkennung in lauten Umgebungen verbessert.
+tr_023,tr,Turkish,curated_natural,Yenilenebilir güneş enerjisi projeleri güneşli bölgelerde hızla yaygınlaşıyor.
+fr_036,fr,French,curated_natural,"Excusez-moi, est-ce que ce bus s'arrête près de la gare ou de l'université?"
+es_045,es,Spanish,domain_composed,Nuestro laboratorio universitario tradujo notas de seminario para detectar patrones de error.
+fr_033,fr,French,curated_natural,"Les étudiantes ont collaboré pour concevoir, programmer et évaluer leur prototype complet."
+en_136,en,English,domain_composed,The conference committee analyzed daily weather bulletins during the autumn semester.
+fr_149,fr,French,domain_composed,Le module vocal a résumé des dialogues de voyage avec des scripts Python reproductibles.
+de_022,de,German,curated_natural,"Die Dozentin erklärte, wie eine Konfusionsmatrix systematische Klassifikationsfehler aufdeckt."
+es_047,es,Spanish,domain_composed,El motor de traducción documentó extractos históricos para detectar patrones de error.
+tr_190,tr,Turkish,domain_composed,Final sonuçlarını yayınlamadan önce ses kayıt cihazı çok dilli haber makalelerini kontrol etti.
+fr_070,fr,French,domain_composed,La spécialiste linguistique a traité des extraits historiques pour le cours de traitement du langage.
+en_115,en,English,domain_composed,The translation engine recorded academic seminar notes without manual feature engineering.
+es_065,es,Spanish,domain_composed,Nuestro laboratorio universitario resumió extractos históricos en seis idiomas diferentes.
+fr_050,fr,French,domain_composed,Le comité de conférence a classifié des enregistrements de cours pour repérer les erreurs récurrentes.
+fr_153,fr,French,domain_composed,Le script d'évaluation a classifié des articles multilingues dans des conditions acoustiques réelles.
+es_178,es,Spanish,domain_composed,Una revisora bilingüe grabó instrucciones de citas médicas antes de publicar los resultados finales.
+de_147,de,German,domain_composed,Die Campusbibliothek fasste zusammen: universitäre Ankündigungen vor der Veröffentlichung der Ergebnisse.
+ar_135,ar,Arabic,domain_composed,درّبت عالمة البيانات تقارير مشاريع الطلاب بزمن استجابة منخفض جداً.
+tr_197,tr,Turkish,domain_composed,Doğal dil işleme dersi için dil uzmanı çapraz dilli değerlendirme çiftlerini karşılaştırdı.
+tr_094,tr,Turkish,domain_composed,Güz döneminde veri bilimci gürültülü mikrofon dökümlerini belgeledi.
+ar_151,ar,Arabic,domain_composed,نسخت وحدة الصوت تقارير مشاريع الطلاب في ظروف صوتية واقعية.
+en_147,en,English,domain_composed,Our university lab translated academic seminar notes to identify recurring error patterns.
+fr_147,fr,French,domain_composed,Une réviseuse bilingue a traité des notes de séminaire avec des scripts Python reproductibles.
+fr_030,fr,French,curated_natural,Où puis-je acheter une carte SIM avec des données mobiles dans le terminal de l'aéroport?
+es_128,es,Spanish,domain_composed,Una científica de datos resumió oraciones de prueba independientes durante el semestre de otoño.
+es_159,es,Spanish,domain_composed,La aplicación móvil grabó transcripciones con ruido durante el semestre de otoño.
+ar_134,ar,Arabic,domain_composed,نظّمت مكتبة الجامعة أزواج تقييم متعددة اللغات لاكتشاف أنماط الأخطاء المتكررة.
+es_148,es,Spanish,domain_composed,El script de evaluación clasificó artículos periodísticos multilingües bajo condiciones acústicas reales.
+de_129,de,German,domain_composed,Die Forschungsgruppe validierte gesprochene Vorlesungsaufnahmen ohne manuelle Merkmalsextraktion.
+tr_172,tr,Turkish,domain_composed,Tekrarlanabilir Python betikleriyle yazılım mühendisi öğrenci proje raporlarını kaydetti.
+tr_166,tr,Turkish,domain_composed,Manuel özellik çıkarımı olmadan üniversite laboratuvarımız gürültülü mikrofon dökümlerini analiz etti.
+ar_007,ar,Arabic,curated_natural,يُقاس أداء الترجمة الآلية عادةً باستخدام مقاييس تلقائية مثل مقياس بليو والمراجعة البشرية.
+tr_186,tr,Turkish,domain_composed,Haftalık makale kulübü tartışması için çeviri motoru tıbbi randevu talimatlarını sınıflandırdı.
+en_164,en,English,domain_composed,The speech module analyzed cross-lingual evaluation pairs to identify recurring error patterns.
+fr_193,fr,French,domain_composed,Notre laboratoire universitaire a comparé des dialogues de voyage pour le séminaire hebdomadaire.
+fr_067,fr,French,domain_composed,Le comité de conférence a validé des consignes médicales sans extraction manuelle complexe.
+en_094,en,English,domain_composed,The language specialist validated campus event announcements with minimal processing latency.
+en_143,en,English,domain_composed,The research group recorded technical benchmark datasets for the weekly journal club discussion.
+ar_194,ar,Arabic,domain_composed,اختبر مختبر الجامعة حوارات سفر دولية باستخدام شيفرات بايثون قابلة للتكرار.
+es_141,es,Spanish,domain_composed,La grabadora de audio clasificó pares de evaluación bilingües mediante scripts reproducibles en Python.
+es_001,es,Spanish,curated_natural,El procesamiento del lenguaje natural permite a las computadoras comprender textos y voz.
+tr_131,tr,Turkish,domain_composed,Güz döneminde mobil uygulama kısa konuşma ifadelerini işledi.
+en_162,en,English,domain_composed,A graduate student recorded daily weather bulletins for the natural language processing course.
+es_176,es,Spanish,domain_composed,El comité de la conferencia resumió conjuntos de datos técnicos bajo condiciones acústicas reales.
+ar_056,ar,Arabic,domain_composed,اعتمدت لجنة المؤتمر جمل اختبار مستقلة في ظروف صوتية واقعية.
+tr_099,tr,Turkish,domain_composed,Manuel özellik çıkarımı olmadan etkileşimli kılavuz günlük hava durumu bültenlerini özetledi.
+de_141,de,German,domain_composed,Das Sprachmodul analysierte zweisprachige Bewertungspaare zur Analyse wiederkehrender Fehler.
+en_089,en,English,domain_composed,The campus library verified daily weather bulletins using reproducible Python scripts.
+fr_142,fr,French,domain_composed,La bibliothèque du campus a vérifié des bulletins météorologiques avec des scripts Python reproductibles.
+es_105,es,Spanish,domain_composed,La biblioteca del campus validó transcripciones con ruido bajo condiciones acústicas reales.
+es_136,es,Spanish,domain_composed,Un tutorial interactivo grabó oraciones de prueba independientes para el curso de procesamiento del lenguaje.
+en_199,en,English,domain_composed,The evaluation script verified spoken lecture recordings across six distinct target languages.
+es_179,es,Spanish,domain_composed,La especialista lingüística grabó artículos periodísticos multilingües durante el semestre de otoño.
+en_190,en,English,domain_composed,Our university lab recorded customer support messages to identify recurring error patterns.
+tr_194,tr,Turkish,domain_composed,Altı farklı dil genelinde ses kayıt cihazı günlük hava durumu bültenlerini işledi.
+es_090,es,Spanish,domain_composed,La grabadora de audio tradujo extractos históricos mediante scripts reproducibles en Python.
+fr_041,fr,French,domain_composed,Le pipeline automatisé a comparé des phrases de test indépendantes avec des scripts Python reproductibles.
+ar_119,ar,Arabic,domain_composed,سجّل جهاز الصوت تعليمات مواعيد طبية لمناقشة النادي العلمي الأسبوعي.
+tr_177,tr,Turkish,domain_composed,Manuel özellik çıkarımı olmadan dil uzmanı kısa konuşma ifadelerini kontrol etti.
+es_097,es,Spanish,domain_composed,El motor de traducción verificó anuncios universitarios para la discusión semanal del club.
+de_066,de,German,domain_composed,Die Campusbibliothek überprüfte tägliche Wetterberichte mit reproduzierbaren Python-Skripten.
+ar_127,ar,Arabic,domain_composed,شرح الدليل التفاعلي رسائل دعم فني لاكتشاف أنماط الأخطاء المتكررة.
+en_014,en,English,curated_natural,How long does the train journey from Medina to Jeddah take during peak hours?
+fr_170,fr,French,domain_composed,Le pipeline automatisé a résumé des consignes médicales pour le cours de traitement du langage.
+de_120,de,German,domain_composed,Die Übersetzungsmaschine analysierte unabhängige Testsätze für den Kurs zur Sprachverarbeitung.
+fr_052,fr,French,domain_composed,Le moteur de traduction a vérifié des annonces universitaires pour le séminaire hebdomadaire.
+de_060,de,German,domain_composed,Die Campusbibliothek übersetzte Kundensupport-Nachrichten in sechs verschiedenen Sprachen.
+tr_193,tr,Turkish,domain_composed,Tekrarlanabilir Python betikleriyle konuşma modülü bilimsel özet koleksiyonlarını belgeledi.
+fr_008,fr,French,curated_natural,La météo prévoit un ciel dégagé et des températures douces pendant tout le week-end.
+tr_150,tr,Turkish,domain_composed,Güz döneminde veri bilimci bağımsız test cümlelerini özetledi.
+en_055,en,English,domain_composed,The mobile application classified scientific abstract collections without manual feature engineering.
+tr_035,tr,Turkish,curated_natural,"Kesinlik, duyarlılık ve F1 skoru her dil için dengeli bir değerlendirme sunar."
+fr_077,fr,French,domain_composed,Le pipeline automatisé a traduit des dialogues de voyage avant de publier les résultats finaux.
+fr_048,fr,French,domain_composed,L'enregistreur audio a analysé des messages d'assistance dans des conditions acoustiques réelles.
+en_192,en,English,domain_composed,The speech module classified noisy microphone transcripts across six distinct target languages.
+en_062,en,English,domain_composed,A bilingual reviewer recorded medical appointment instructions before publishing the final benchmark.
+en_066,en,English,domain_composed,The conference committee verified student project reports to identify recurring error patterns.
+de_065,de,German,domain_composed,Eine Datenwissenschaftlerin validierte historische Handschriftenauszüge vor der Veröffentlichung der Ergebnisse.
+en_179,en,English,domain_composed,The audio recorder translated historical manuscript excerpts using reproducible Python scripts.
+tr_117,tr,Turkish,domain_composed,Tekrarlayan hata örüntülerini bulmak için konuşma modülü çapraz dilli değerlendirme çiftlerini analiz etti.
+ar_010,ar,Arabic,curated_natural,صباح الخير، هل يمكنك مساعدتي في العثور على بوابة المغادرة للرحلة الدولية؟
+ar_086,ar,Arabic,domain_composed,حلّل الفريق البحثي تسجيلات محاضرات صوتية دون تدخل يدوي في استخراج الخصائص.
+fr_058,fr,French,domain_composed,La bibliothèque du campus a traité des phrases de test indépendantes dans des conditions acoustiques réelles.
+fr_102,fr,French,domain_composed,Le moteur de traduction a traité des dialogues de voyage pendant le semestre d'automne.
+fr_164,fr,French,domain_composed,Une réviseuse bilingue a documenté des articles multilingues pour le cours de traitement du langage.
+en_052,en,English,domain_composed,The evaluation script analyzed academic seminar notes for the weekly journal club discussion.
+ar_029,ar,Arabic,curated_natural,يوفر التحقق المتقاطع تقديراً موثوقاً لدقة المصنف على البيانات غير المرئية مسبقاً.

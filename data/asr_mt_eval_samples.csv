@@ -1,0 +1,15 @@
+sample_id,src_lang,tgt_lang,reference_transcript,reference_translation,domain
+S01,ar,en,تساعد معالجة اللغات الطبيعية الحواسيب على فهم الكلام البشري.,Natural language processing helps computers understand human speech.,NLP/Academic
+S02,ar,en,كم تستغرق رحلة القطار من المدينة المنورة إلى جدة؟,How long does the train journey from Medina to Jeddah take?,Travel
+S03,ar,en,يرجى التحدث بوضوح أمام الميكروفون أثناء اختبار التسجيل الصوتي.,Please speak clearly into the microphone during the audio recording test.,Instruction
+S04,en,ar,The student submitted her final project before the Saturday deadline.,سلّمت الطالبة مشروعها النهائي قبل الموعد المحدد يوم السبت.,University
+S05,en,ar,Machine translation quality is evaluated using BLEU and human review.,يُقيَّم جودة الترجمة الآلية باستخدام مقياس بليو والمراجعة البشرية.,NLP/Academic
+S06,en,ar,"Good morning, where is the departure gate for the international flight?",صباح الخير، أين تقع بوابة المغادرة للرحلة الدولية؟,Travel
+S07,fr,en,Les modèles multilingues transcrivent des enregistrements dans plusieurs langues.,Multilingual models transcribe recordings in several languages.,NLP/Academic
+S08,fr,en,Pouvez-vous recommander une bibliothèque calme près du bâtiment d'ingénierie?,Can you recommend a quiet library near the engineering building?,University
+S09,es,en,El hospital implementó un sistema digital de citas para los pacientes.,The hospital implemented a digital appointment system for patients.,Healthcare
+S10,es,en,Muchas gracias por sus comentarios sobre nuestra propuesta de proyecto.,Thank you very much for your feedback on our project proposal.,University
+S11,de,en,Die Wettervorhersage meldet klaren Himmel für das gesamte Wochenende.,The weather forecast reports clear skies for the entire weekend.,Daily Life
+S12,de,en,Bitte sprechen Sie während des Tests langsam und deutlich.,Please speak slowly and clearly during the test.,Instruction
+S13,tr,en,Doğal dil işleme bilgisayarların yazılı metinleri anlamasını sağlar.,Natural language processing enables computers to understand written texts.,NLP/Academic
+S14,tr,en,Havalimanı terminalinde mobil internet paketi olan bir SIM kart nereden alabilirim?,Where can I buy a SIM card with a mobile internet package at the airport terminal?,Travel
